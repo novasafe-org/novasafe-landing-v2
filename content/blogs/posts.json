@@ -1,5 +1,19 @@
 [
   {
+    "slug": "oauth-2-0-authorization-code-flow-with-pkce",
+    "title": "OAuth 2.0 Authorization Code Flow With PKCE",
+    "markdownFile": "oauth-2-0-authorization-code-flow-with-pkce.md",
+    "description": "The OAuth 2.0 authorization code flow lets an application obtain access tokens without asking users to hand over their passwords. Adding PKCE—Proof Key for Code Exchange—helps protect the flow when…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-23T19:31:03.475Z",
+    "updatedAt": "2026-12-23T19:31:03.475Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "jwt-algorithm-confusion-explained",
     "title": "JWT Algorithm Confusion Explained",
     "markdownFile": "jwt-algorithm-confusion-explained.md",

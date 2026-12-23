@@ -1,5 +1,19 @@
 [
   {
+    "slug": "jwt-algorithm-confusion-explained",
+    "title": "JWT Algorithm Confusion Explained",
+    "markdownFile": "jwt-algorithm-confusion-explained.md",
+    "description": "JSON Web Tokens JWTs are widely used to carry claims between applications and APIs. Their compact format can make them look self-describing, but a token’s header is still input supplied by whoever …",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-23T15:31:04.788Z",
+    "updatedAt": "2026-12-23T15:31:04.788Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "jwt-validation-mistakes-to-avoid",
     "title": "JWT Validation Mistakes to Avoid",
     "markdownFile": "jwt-validation-mistakes-to-avoid.md",

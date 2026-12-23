@@ -1,5 +1,19 @@
 [
   {
+    "slug": "oauth-token-audience-and-scope-validation",
+    "title": "OAuth Token Audience and Scope Validation",
+    "markdownFile": "oauth-token-audience-and-scope-validation.md",
+    "description": "An OAuth access token is useful only when the resource server receiving it can determine whether it was issued for that service and what the caller is allowed to do. Two checks help answer those qu…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-23T23:31:01.545Z",
+    "updatedAt": "2026-12-23T23:31:01.545Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "oauth-2-0-authorization-code-flow-with-pkce",
     "title": "OAuth 2.0 Authorization Code Flow With PKCE",
     "markdownFile": "oauth-2-0-authorization-code-flow-with-pkce.md",

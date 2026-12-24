@@ -1,5 +1,19 @@
 [
   {
+    "slug": "graphql-field-level-authorization",
+    "title": "GraphQL Field-Level Authorization",
+    "markdownFile": "graphql-field-level-authorization.md",
+    "description": "GraphQL lets clients request specific fields, which makes it flexible for product teams—and easy to overlook where sensitive data is exposed. A query might return a user’s public profile and, in th…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-24T23:31:02.248Z",
+    "updatedAt": "2026-12-24T23:31:02.248Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "graphql-introspection-exposure-decisions",
     "title": "GraphQL Introspection Exposure Decisions",
     "markdownFile": "graphql-introspection-exposure-decisions.md",

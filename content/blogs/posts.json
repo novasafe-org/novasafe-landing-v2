@@ -1,5 +1,19 @@
 [
   {
+    "slug": "openid-connect-id-tokens-vs-access-tokens",
+    "title": "OpenID Connect ID Tokens vs Access Tokens",
+    "markdownFile": "openid-connect-id-tokens-vs-access-tokens.md",
+    "description": "OpenID Connect OIDC and OAuth 2.0 often appear together in the same sign-in flow, so it is easy to treat their tokens as interchangeable. That shortcut can create serious security gaps: an API may …",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-24T07:31:05.245Z",
+    "updatedAt": "2026-12-24T07:31:05.245Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "refresh-token-rotation-and-reuse-detection",
     "title": "Refresh Token Rotation and Reuse Detection",
     "markdownFile": "refresh-token-rotation-and-reuse-detection.md",

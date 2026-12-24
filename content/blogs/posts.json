@@ -1,5 +1,19 @@
 [
   {
+    "slug": "refresh-token-rotation-and-reuse-detection",
+    "title": "Refresh Token Rotation and Reuse Detection",
+    "markdownFile": "refresh-token-rotation-and-reuse-detection.md",
+    "description": "Refresh tokens let an application obtain new access tokens without asking a user to authenticate again. Because they can extend a session for a long time, a stolen refresh token is valuable to an a…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-24T03:30:58.854Z",
+    "updatedAt": "2026-12-24T03:30:58.854Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "oauth-token-audience-and-scope-validation",
     "title": "OAuth Token Audience and Scope Validation",
     "markdownFile": "oauth-token-audience-and-scope-validation.md",

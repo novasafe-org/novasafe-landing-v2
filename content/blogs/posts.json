@@ -1,5 +1,19 @@
 [
   {
+    "slug": "graphql-introspection-exposure-decisions",
+    "title": "GraphQL Introspection Exposure Decisions",
+    "markdownFile": "graphql-introspection-exposure-decisions.md",
+    "description": "GraphQL introspection helps developers and tools discover an API’s schema: its types, fields, arguments, and operations. That visibility powers documentation, IDE autocomplete, and client generatio…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-24T19:31:01.730Z",
+    "updatedAt": "2026-12-24T19:31:01.730Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-gateway-security-controls",
     "title": "API Gateway Security Controls",
     "markdownFile": "api-gateway-security-controls.md",

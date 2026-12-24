@@ -1,5 +1,19 @@
 [
   {
+    "slug": "saml-assertion-validation-fundamentals",
+    "title": "SAML Assertion Validation Fundamentals",
+    "markdownFile": "saml-assertion-validation-fundamentals.md",
+    "description": "SAML can let an application accept a user’s identity from an external identity provider IdP, but receiving an XML document is not the same as verifying that identity. The service provider SP—the ap…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-24T11:31:00.444Z",
+    "updatedAt": "2026-12-24T11:31:00.444Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "openid-connect-id-tokens-vs-access-tokens",
     "title": "OpenID Connect ID Tokens vs Access Tokens",
     "markdownFile": "openid-connect-id-tokens-vs-access-tokens.md",

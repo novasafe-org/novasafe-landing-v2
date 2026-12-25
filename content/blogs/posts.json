@@ -1,5 +1,19 @@
 [
   {
+    "slug": "api-secrets-in-client-side-applications",
+    "title": "API Secrets in Client-Side Applications",
+    "markdownFile": "api-secrets-in-client-side-applications.md",
+    "description": "A value placed in a browser or mobile app should be treated as visible to the person using that app. It may be bundled into JavaScript, embedded in an application package, returned by a runtime req…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-25T23:30:56.700Z",
+    "updatedAt": "2026-12-25T23:30:56.700Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "deprecated-api-version-risk-management",
     "title": "Deprecated API Version Risk Management",
     "markdownFile": "deprecated-api-version-risk-management.md",

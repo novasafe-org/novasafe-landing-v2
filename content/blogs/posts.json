@@ -1,5 +1,19 @@
 [
   {
+    "slug": "api-inventory-and-shadow-api-discovery",
+    "title": "API Inventory and Shadow API Discovery",
+    "markdownFile": "api-inventory-and-shadow-api-discovery.md",
+    "description": "An API inventory is more than a list of hostnames. It is a maintained view of the interfaces your organization operates, who owns them, how they are exposed, and what data or business functions the…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-25T15:31:02.180Z",
+    "updatedAt": "2026-12-25T15:31:02.180Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-schema-validation-in-ci",
     "title": "API Schema Validation in CI",
     "markdownFile": "api-schema-validation-in-ci.md",

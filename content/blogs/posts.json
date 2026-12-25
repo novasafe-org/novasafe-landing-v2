@@ -1,5 +1,19 @@
 [
   {
+    "slug": "grpc-security-and-mutual-tls",
+    "title": "gRPC Security and Mutual TLS",
+    "markdownFile": "grpc-security-and-mutual-tls.md",
+    "description": "gRPC uses HTTP/2 to carry remote procedure calls, but the transport alone does not decide who is allowed to call a method. A secure design must protect data in transit, authenticate the endpoints, …",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-25T03:31:02.977Z",
+    "updatedAt": "2026-12-25T03:31:02.977Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "graphql-field-level-authorization",
     "title": "GraphQL Field-Level Authorization",
     "markdownFile": "graphql-field-level-authorization.md",

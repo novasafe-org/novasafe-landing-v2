@@ -1,5 +1,19 @@
 [
   {
+    "slug": "deprecated-api-version-risk-management",
+    "title": "Deprecated API Version Risk Management",
+    "markdownFile": "deprecated-api-version-risk-management.md",
+    "description": "An older API version can remain in use long after a newer version is released. That does not automatically make the older version vulnerable, but it can leave a service exposed to risks that are ha…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-25T19:30:59.697Z",
+    "updatedAt": "2026-12-25T19:30:59.697Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-inventory-and-shadow-api-discovery",
     "title": "API Inventory and Shadow API Discovery",
     "markdownFile": "api-inventory-and-shadow-api-discovery.md",

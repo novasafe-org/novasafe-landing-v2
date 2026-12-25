@@ -1,5 +1,33 @@
 [
   {
+    "slug": "api-schema-validation-in-ci",
+    "title": "API Schema Validation in CI",
+    "markdownFile": "api-schema-validation-in-ci.md",
+    "description": "An API schema is a contract: it describes the operations a service exposes, the data those operations accept and return, and—in formats such as OpenAPI—details such as authentication schemes and re…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-25T11:31:02.749Z",
+    "updatedAt": "2026-12-25T11:31:02.749Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "slug": "websocket-api-authentication",
+    "title": "WebSocket API Authentication",
+    "markdownFile": "websocket-api-authentication.md",
+    "description": "WebSockets keep a connection open so a client and server can exchange messages in both directions. That persistent connection makes real-time features possible, but it also changes how teams need t…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-25T07:31:01.880Z",
+    "updatedAt": "2026-12-25T07:31:01.880Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "grpc-security-and-mutual-tls",
     "title": "gRPC Security and Mutual TLS",
     "markdownFile": "grpc-security-and-mutual-tls.md",

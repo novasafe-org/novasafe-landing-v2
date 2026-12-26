@@ -1,5 +1,19 @@
 [
   {
+    "slug": "api-bola-testing-in-authorized-labs",
+    "title": "API BOLA Testing in Authorized Labs",
+    "markdownFile": "api-bola-testing-in-authorized-labs.md",
+    "description": "Broken object-level authorization BOLA occurs when an API lets a caller access or change an object they are not permitted to use. The request may be authenticated and the endpoint may be available …",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-26T15:31:02.998Z",
+    "updatedAt": "2026-12-26T15:31:02.998Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "service-to-service-api-identity",
     "title": "Service-to-Service API Identity",
     "markdownFile": "service-to-service-api-identity.md",

@@ -1,5 +1,19 @@
 [
   {
+    "slug": "api-security-testing-with-owasp-zap",
+    "title": "API Security Testing With OWASP ZAP",
+    "markdownFile": "api-security-testing-with-owasp-zap.md",
+    "description": "APIs often expose sensitive data and business operations through endpoints that are easy to overlook in a browser-focused security review. OWASP ZAP can help developers discover and test API routes…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-26T23:31:01.203Z",
+    "updatedAt": "2026-12-26T23:31:01.203Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-data-minimization-and-response-filtering",
     "title": "API Data Minimization and Response Filtering",
     "markdownFile": "api-data-minimization-and-response-filtering.md",

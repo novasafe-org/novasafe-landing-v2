@@ -1,5 +1,19 @@
 [
   {
+    "slug": "api-data-minimization-and-response-filtering",
+    "title": "API Data Minimization and Response Filtering",
+    "markdownFile": "api-data-minimization-and-response-filtering.md",
+    "description": "An API response can expose information an application never intended to share—not only through obvious secrets, but also through internal fields, personal data, or properties a particular caller do…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-26T19:30:58.380Z",
+    "updatedAt": "2026-12-26T19:30:58.380Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-bola-testing-in-authorized-labs",
     "title": "API BOLA Testing in Authorized Labs",
     "markdownFile": "api-bola-testing-in-authorized-labs.md",

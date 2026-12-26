@@ -1,5 +1,19 @@
 [
   {
+    "slug": "webhook-replay-attack-prevention",
+    "title": "Webhook Replay Attack Prevention",
+    "markdownFile": "webhook-replay-attack-prevention.md",
+    "description": "Webhooks let one service notify another when an event occurs. Because a webhook is an HTTP request, an attacker who captures a valid request may try to send it again. If the receiver treats every d…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-26T03:31:01.120Z",
+    "updatedAt": "2026-12-26T03:31:01.120Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-secrets-in-client-side-applications",
     "title": "API Secrets in Client-Side Applications",
     "markdownFile": "api-secrets-in-client-side-applications.md",

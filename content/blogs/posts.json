@@ -1,5 +1,19 @@
 [
   {
+    "slug": "api-request-signing-patterns",
+    "title": "API Request Signing Patterns",
+    "markdownFile": "api-request-signing-patterns.md",
+    "description": "API request signing lets a server check whether a request was created by a party with an authorized key and whether specified parts of the request changed in transit. It is useful for server-to-ser…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-26T07:31:11.396Z",
+    "updatedAt": "2026-12-26T07:31:11.396Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "webhook-replay-attack-prevention",
     "title": "Webhook Replay Attack Prevention",
     "markdownFile": "webhook-replay-attack-prevention.md",

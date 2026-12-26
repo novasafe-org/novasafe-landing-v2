@@ -1,5 +1,19 @@
 [
   {
+    "slug": "service-to-service-api-identity",
+    "title": "Service-to-Service API Identity",
+    "markdownFile": "service-to-service-api-identity.md",
+    "description": "When one service calls another, the receiving API needs to know which workload is calling, whether that identity can be trusted, and what it is allowed to do. Treating that call as trusted simply b…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-26T11:31:03.030Z",
+    "updatedAt": "2026-12-26T11:31:03.030Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-request-signing-patterns",
     "title": "API Request Signing Patterns",
     "markdownFile": "api-request-signing-patterns.md",

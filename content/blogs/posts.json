@@ -1,5 +1,19 @@
 [
   {
+    "slug": "rate-limit-bypass-prevention-design",
+    "title": "Rate Limit Bypass Prevention Design",
+    "markdownFile": "rate-limit-bypass-prevention-design.md",
+    "description": "Rate limits help protect APIs from excessive use, accidental overload, and some forms of abuse. But a limit is only as effective as the identity it counts, the state it shares across servers, and t…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-27T03:31:01.865Z",
+    "updatedAt": "2026-12-27T03:31:01.865Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-security-testing-with-owasp-zap",
     "title": "API Security Testing With OWASP ZAP",
     "markdownFile": "api-security-testing-with-owasp-zap.md",

@@ -1,5 +1,19 @@
 [
   {
+    "slug": "third-party-api-risk-assessment",
+    "title": "Third-Party API Risk Assessment",
+    "markdownFile": "third-party-api-risk-assessment.md",
+    "description": "Third-party APIs can save development time and add valuable capabilities, but each integration also creates a dependency outside your direct control. A vendor outage, compromised credential, overly…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-27T23:30:58.195Z",
+    "updatedAt": "2026-12-27T23:30:58.195Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-security-for-mobile-backends",
     "title": "API Security for Mobile Backends",
     "markdownFile": "api-security-for-mobile-backends.md",

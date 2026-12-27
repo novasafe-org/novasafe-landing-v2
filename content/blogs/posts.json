@@ -1,5 +1,19 @@
 [
   {
+    "slug": "serverless-api-threat-modeling",
+    "title": "Serverless API Threat Modeling",
+    "markdownFile": "serverless-api-threat-modeling.md",
+    "description": "Serverless APIs can be quick to build and easy to scale, but their security boundaries are spread across API gateways, functions, identity providers, event sources, data stores, and cloud permissio…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-27T15:31:05.331Z",
+    "updatedAt": "2026-12-27T15:31:05.331Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-error-messages-and-information-disclosure",
     "title": "API Error Messages and Information Disclosure",
     "markdownFile": "api-error-messages-and-information-disclosure.md",

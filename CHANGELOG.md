@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.24
+
+### Changed
+
+Add refund policy link and set yearly Pro to $39.99
+
 ## v1.1.23
 
 ### Changed

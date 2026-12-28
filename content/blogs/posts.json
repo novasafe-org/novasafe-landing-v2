@@ -1,5 +1,19 @@
 [
   {
+    "slug": "api-logging-without-exposing-secrets",
+    "title": "API Logging Without Exposing Secrets",
+    "markdownFile": "api-logging-without-exposing-secrets.md",
+    "description": "API logs help developers troubleshoot failures, investigate abuse, and understand service behavior. But logging a full request or response can also copy credentials, personal data, or confidential …",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-28T11:31:02.008Z",
+    "updatedAt": "2026-12-28T11:31:02.008Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-authorization-unit-test-patterns",
     "title": "API Authorization Unit Test Patterns",
     "markdownFile": "api-authorization-unit-test-patterns.md",

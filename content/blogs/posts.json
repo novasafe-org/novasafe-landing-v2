@@ -1,5 +1,19 @@
 [
   {
+    "slug": "api-security-posture-management",
+    "title": "API Security Posture Management",
+    "markdownFile": "api-security-posture-management.md",
+    "description": "APIs connect applications, services, partners, and customers—but that connectivity also creates a broad and often changing attack surface. An endpoint may be secure in one environment and exposed i…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-28T23:31:01.410Z",
+    "updatedAt": "2026-12-28T23:31:01.410Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "graphql-denial-of-service-prevention",
     "title": "GraphQL Denial-of-Service Prevention",
     "markdownFile": "graphql-denial-of-service-prevention.md",

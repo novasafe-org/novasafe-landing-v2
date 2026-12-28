@@ -64,6 +64,7 @@ export const seoRoutes = Object.freeze([
   // ---- Legal -----------------------------------------------------------
   { path: "/legal/privacy",                    priority: 0.4, changefreq: "yearly"  },
   { path: "/legal/terms",                      priority: 0.4, changefreq: "yearly"  },
+  { path: "/legal/refunds",                    priority: 0.4, changefreq: "yearly"  },
   { path: "/legal/security",                   priority: 0.4, changefreq: "yearly"  },
   { path: "/legal/cookies",                    priority: 0.3, changefreq: "yearly"  },
   { path: "/legal/responsible-disclosure",     priority: 0.3, changefreq: "yearly"  },

@@ -127,6 +127,12 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://novasafe.io/legal/refunds</loc>
+    <lastmod>2026-06-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://novasafe.io/legal/security</loc>
     <lastmod>2026-06-25</lastmod>
     <changefreq>yearly</changefreq>

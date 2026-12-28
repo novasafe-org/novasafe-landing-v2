@@ -25,6 +25,7 @@ import IncidentDetailPage from "./pages/status/IncidentDetailPage";
 
 import Privacy from "./pages/legal/Privacy";
 import Terms from "./pages/legal/Terms";
+import Refunds from "./pages/legal/Refunds";
 import SecurityPolicyPage from "./pages/legal/SecurityPolicy";
 import Cookies from "./pages/legal/Cookies";
 import ResponsibleDisclosure from "./pages/legal/ResponsibleDisclosure";
@@ -84,6 +85,7 @@ const App = () => (
           {/* Legal */}
           <Route path="/legal/privacy" element={<Privacy />} />
           <Route path="/legal/terms" element={<Terms />} />
+          <Route path="/legal/refunds" element={<Refunds />} />
           <Route path="/legal/security" element={<SecurityPolicyPage />} />
           <Route path="/legal/cookies" element={<Cookies />} />
           <Route path="/legal/responsible-disclosure" element={<ResponsibleDisclosure />} />

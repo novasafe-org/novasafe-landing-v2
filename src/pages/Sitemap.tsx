@@ -31,6 +31,7 @@ const groups: { t: string; l: { label: string; href: string }[] }[] = [
   { t: "Legal", l: [
     { label: "Privacy Policy", href: "/legal/privacy" },
     { label: "Terms of Service", href: "/legal/terms" },
+    { label: "Refund Policy", href: "/legal/refunds" },
     { label: "Security Policy", href: "/legal/security" },
     { label: "Cookie Policy", href: "/legal/cookies" },
     { label: "Responsible Disclosure", href: "/legal/responsible-disclosure" },

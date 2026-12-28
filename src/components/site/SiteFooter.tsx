@@ -30,6 +30,7 @@ const cols: { t: string; l: { label: string; href: string }[] }[] = [
       // { label: "Contact", href: "/contact" },
       { label: "Privacy", href: "/legal/privacy" },
       { label: "Terms", href: "/legal/terms" },
+      { label: "Refund policy", href: "/legal/refunds" },
     ],
   },
 ];

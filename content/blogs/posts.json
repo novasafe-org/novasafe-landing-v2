@@ -1,5 +1,19 @@
 [
   {
+    "slug": "api-security-regression-testing",
+    "title": "API Security Regression Testing",
+    "markdownFile": "api-security-regression-testing.md",
+    "description": "An API can be secure today and vulnerable after tomorrow’s change. A new endpoint, altered authorization check, updated dependency, or changed deployment setting can quietly reintroduce a weakness …",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-28T03:30:56.881Z",
+    "updatedAt": "2026-12-28T03:30:56.881Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "third-party-api-risk-assessment",
     "title": "Third-Party API Risk Assessment",
     "markdownFile": "third-party-api-risk-assessment.md",

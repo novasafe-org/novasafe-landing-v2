@@ -16,7 +16,7 @@ type Cycle = "monthly" | "yearly";
 
 const proPrice = {
   monthly: { amt: "$3.99", per: "/month", sub: "Billed monthly" },
-  yearly:  { amt: "$49.99", per: "/year",  sub: "$4.16/mo · save 16%" },
+  yearly:  { amt: "$39.99", per: "/year",  sub: "$3.33/mo · save 16%" },
 };
 
 const freeFeatures = [

@@ -76,6 +76,7 @@ export const LANDING_ROUTES = Object.freeze({
   legal: Object.freeze({
     privacy: "/legal/privacy",
     terms: "/legal/terms",
+    refunds: "/legal/refunds",
     cookies: "/legal/cookies",
     security: "/legal/security",
     responsibleDisclosure: "/legal/responsible-disclosure",

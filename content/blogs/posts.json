@@ -1,5 +1,19 @@
 [
   {
+    "slug": "graphql-denial-of-service-prevention",
+    "title": "GraphQL Denial-of-Service Prevention",
+    "markdownFile": "graphql-denial-of-service-prevention.md",
+    "description": "GraphQL gives clients flexibility to request exactly the data they need. That flexibility can also let a client submit operations that are much more expensive to execute than a typical REST request…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "api-security",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-28T19:31:00.919Z",
+    "updatedAt": "2026-12-28T19:31:00.919Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-logging-without-exposing-secrets",
     "title": "API Logging Without Exposing Secrets",
     "markdownFile": "api-logging-without-exposing-secrets.md",

@@ -1,5 +1,19 @@
 [
   {
+    "slug": "access-reviews-and-certification-workflows",
+    "title": "Access Reviews and Certification Workflows",
+    "markdownFile": "access-reviews-and-certification-workflows.md",
+    "description": "Access can become outdated as people change roles, projects end, and systems evolve. A user may retain permissions from a former job, a contractor account may remain active after an engagement, or …",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "identity-and-access-management",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-29T19:31:05.875Z",
+    "updatedAt": "2026-12-29T19:31:05.875Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "policy-based-access-control-patterns",
     "title": "Policy-Based Access Control Patterns",
     "markdownFile": "policy-based-access-control-patterns.md",

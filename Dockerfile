@@ -51,7 +51,7 @@ RUN pnpm build
 # -----------------------------------------------------------------------------
 FROM nginx:alpine AS runner
 
-RUN apk add --no-cache wget && rm /etc/nginx/conf.d/default.conf
+RUN apk upgrade --no-cache && apk add --no-cache wget && rm /etc/nginx/conf.d/default.conf
 
 COPY --from=builder /app/dist /usr/share/nginx/html
 COPY nginx.conf /etc/nginx/conf.d/default.conf

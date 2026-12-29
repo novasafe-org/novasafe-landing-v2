@@ -11,6 +11,6 @@ export default () => <FeaturePage
     { icon: ShieldCheck, title: "Policy engine", desc: "Enforce MFA, session length, export restrictions." },
     { icon: GitBranch, title: "Vault templates", desc: "Provision standard vaults for new projects in seconds." },
     { icon: Activity, title: "Full audit trail", desc: "Every access logged and exportable." },
-    { icon: FileCheck, title: "Compliance reports", desc: "One-click SOC 2 / ISO evidence exports." },
+    { icon: FileCheck, title: "Access reports", desc: "Export vault access history for internal review." },
   ]}
 />;

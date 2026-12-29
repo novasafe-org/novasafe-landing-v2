@@ -4,19 +4,19 @@ import { FileCheck, Shield, Globe, Lock } from "lucide-react";
 
 export default () => (
   <PageShell>
-    <PageHero eyebrow="Compliance" title={<>Certified, audited, <span className="text-gradient-primary">accountable.</span></>} lede="Independent assurance for every regulated framework that matters. Reports available under NDA in minutes." />
+    <PageHero eyebrow="Compliance" title={<>Security practices, <span className="text-gradient-primary">without overstated claims.</span></>} lede="NovaSafe does not currently claim SOC 2 Type II or ISO 27001 certification. The notes below describe design goals, not issued certifications." />
     <Section className="!pt-0">
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        <FeatureCard icon={FileCheck} title="SOC 2 Type II" desc="Audited annually. Zero findings 2024 & 2025." />
-        <FeatureCard icon={Shield} title="ISO/IEC 27001" desc="Certified ISMS, scope: global." />
-        <FeatureCard icon={Globe} title="GDPR / UK GDPR" desc="EU-resident processing, standard SCCs." />
-        <FeatureCard icon={Lock} title="HIPAA" desc="BAA available for covered entities." />
-        <FeatureCard icon={FileCheck} title="ISO/IEC 27017" desc="Cloud-services controls." />
-        <FeatureCard icon={FileCheck} title="ISO/IEC 27018" desc="Cloud personal-data protection." />
-        <FeatureCard icon={Shield} title="PCI DSS SAQ-D" desc="Card data handling controls." />
-        <FeatureCard icon={Globe} title="CCPA / CPRA" desc="California consumer rights honored." />
+        <FeatureCard icon={FileCheck} title="No SOC 2 claim" desc="We do not claim a SOC 2 Type II report." />
+        <FeatureCard icon={Shield} title="No ISO 27001 claim" desc="We do not claim ISO 27001 certification." />
+        <FeatureCard icon={Globe} title="GDPR / UK GDPR" desc="Privacy practices designed with these frameworks in mind." />
+        <FeatureCard icon={Lock} title="Payments" desc="Card payments are handled by Paddle.com as Merchant of Record." />
+        <FeatureCard icon={FileCheck} title="Access logging" desc="Vault access history can be reviewed by account owners." />
+        <FeatureCard icon={FileCheck} title="Encryption" desc="Vault contents are encrypted on the device before sync." />
+        <FeatureCard icon={Shield} title="Card data" desc="NovaSafe does not store full card numbers." />
+        <FeatureCard icon={Globe} title="CCPA / CPRA" desc="California consumer rights are described in our Privacy Policy." />
       </div>
     </Section>
-    <CTASection title="Request our compliance pack" lede="SOC 2, ISO, DPA, pen-test summary, sub-processor list — bundled for your security review." primary={{ label: "Request access", to: "/contact" }} secondary={{ label: "Read security policy", to: "/legal/security" }} />
+    <CTASection title="Ask about security practices" lede="Questions about encryption, privacy, or billing can be sent through the contact form. We do not offer SOC 2 or ISO reports." primary={{ label: "Contact us", to: "/contact" }} secondary={{ label: "Read security policy", to: "/legal/security" }} />
   </PageShell>
 );

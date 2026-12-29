@@ -44,7 +44,7 @@ export default function Sitemap() {
       <PageHero
         eyebrow="Sitemap"
         title="Everything on NovaSafe"
-        lede="A flat, indexed list of every public page on novasafe.app."
+        lede="A flat, indexed list of every public page on novasafe.io."
       />
       <Section className="!pt-0">
         <div className="mx-auto grid max-w-5xl gap-10 sm:grid-cols-2 lg:grid-cols-4">

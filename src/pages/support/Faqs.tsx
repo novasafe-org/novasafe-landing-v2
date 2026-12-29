@@ -12,7 +12,7 @@ export default () => (
         { q: "Can I import from 1Password, LastPass, Bitwarden, Dashlane?", a: "Yes — guided importers exist for each. See /docs/migration for step-by-step guides." },
         { q: "How much does NovaSafe cost?", a: "Personal is free forever. Premium is $3.99/month or ₹149/month with annual discounts. Business and Enterprise are custom-priced." },
         { q: "Do you have an open-source version?", a: "Our cryptographic primitives, SDKs, and CLI are open source. The server is closed source but reproducibly built — see /open-source." },
-        { q: "Is NovaSafe SOC 2 compliant?", a: "Yes — SOC 2 Type II audited annually with zero findings. ISO 27001 certified. Reports available under NDA." },
+        { q: "Is NovaSafe SOC 2 or ISO 27001 certified?", a: "No. NovaSafe does not currently claim SOC 2 Type II or ISO 27001 certification. We design controls with common security frameworks in mind, and we do not publish audit reports." },
         { q: "Can I self-host?", a: "Enterprise customers can deploy NovaSafe in a private VPC or on-prem with our control-plane license. Contact sales for details." },
       ]} />
     </Section>

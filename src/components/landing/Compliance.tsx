@@ -5,7 +5,7 @@ const items = [
   { icon: Lock, k: "AES-256 + XChaCha20", v: "Modern, audited cryptography in every layer.", spec: "FIPS-aligned primitives" },
   { icon: ShieldCheck, k: "End-to-end encryption", v: "Sealed on device, sealed in transit, sealed at rest.", spec: "TLS 1.3 · pinned" },
   { icon: KeyRound, k: "You hold the keys", v: "Master key never leaves your device. Period.", spec: "no key escrow" },
-  { icon: FileCheck2, k: "Compliance-ready", v: "GDPR, SOC 2, ISO 27001-aligned controls.", spec: "audit trails included" },
+  { icon: FileCheck2, k: "Privacy controls", v: "Designed with GDPR principles in mind. NovaSafe does not claim SOC 2 or ISO 27001 certification.", spec: "not a certification" },
   { icon: Globe2, k: "Region pinning", v: "Choose where encrypted blobs are stored.", spec: "EU · US · APAC" },
 ];
 
@@ -44,7 +44,7 @@ export const Compliance = () => {
         </div>
 
         <div className="mx-auto mt-12 flex flex-wrap items-center justify-center gap-3 text-[12px] font-medium text-ink-soft">
-          {["SOC 2 Type II", "ISO 27001", "GDPR", "HIPAA-ready", "PCI-DSS", "CCPA"].map((b) => (
+          {["Zero-knowledge", "AES-256", "TLS 1.3", "GDPR principles"].map((b) => (
             <span key={b} className="rounded-full border border-border bg-card px-3 py-1 shadow-xs">
               {b}
             </span>

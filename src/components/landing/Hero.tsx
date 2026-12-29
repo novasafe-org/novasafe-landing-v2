@@ -71,7 +71,7 @@ export const Hero = () => {
             <span className="h-1 w-1 rounded-full bg-border" />
             <span>AES-256 · XChaCha20</span>
             <span className="h-1 w-1 rounded-full bg-border" />
-            <span>SOC 2 ready</span>
+            <span>Zero-knowledge by design</span>
           </div>
         </div>
 

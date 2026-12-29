@@ -43,6 +43,6 @@ export const resolveBlogShareUrl = (slug: string): string => {
   if (typeof window !== "undefined" && window.location.href) {
     return window.location.href.split("#")[0];
   }
-  const origin = import.meta.env.VITE_SITE_URL?.replace(/\/$/, "") || "https://novasafe.app";
+  const origin = import.meta.env.VITE_SITE_URL?.replace(/\/$/, "") || "https://novasafe.io";
   return `${origin}/blog/${slug}`;
 };

@@ -47,8 +47,8 @@ export const SiteFooter = () => {
           <p className="mt-4 max-w-xs text-[13.5px] leading-relaxed text-ink-soft">
             Your digital life — sealed with zero-knowledge encryption. Only you can open it.
           </p>
-          <a href="mailto:support@novasafe.app" className="mt-4 inline-block font-mono text-[12.5px] text-primary hover:underline">
-            support@novasafe.app
+          <a href="mailto:support@novasafe.io" className="mt-4 inline-block font-mono text-[12.5px] text-primary hover:underline">
+            support@novasafe.io
           </a>
           <div className="mt-6 flex items-center gap-2">
             {[Github, Twitter, Linkedin, Youtube].map((Icon, i) => (

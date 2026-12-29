@@ -23,13 +23,13 @@ const Security = () => (
     </Section>
 
     <Section>
-      <SectionHead eyebrow="Compliance" title="Independently audited & certified" />
+      <SectionHead eyebrow="Compliance" title="Security practices, without certification claims" lede="NovaSafe does not currently claim SOC 2 Type II or ISO 27001 certification. Controls are designed with common privacy and security frameworks in mind." />
       <div className="mx-auto grid max-w-5xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {[
-          { t: "SOC 2 Type II", d: "Annual audit by Big-Four firm." },
-          { t: "ISO/IEC 27001", d: "ISMS certified since 2024." },
-          { t: "GDPR & CCPA", d: "EU & California compliant DPA." },
-          { t: "HIPAA-ready", d: "BAA available for healthcare." },
+          { t: "Zero-knowledge", d: "Vault contents stay encrypted on your device." },
+          { t: "No certification claim", d: "We do not claim SOC 2 or ISO 27001 certification." },
+          { t: "GDPR & CCPA", d: "Privacy practices designed around these frameworks." },
+          { t: "Encryption in transit", d: "TLS protects traffic between clients and our servers." },
         ].map((c) => (
           <div key={c.t} className="rounded-2xl border border-border/70 bg-card/70 p-6 text-center backdrop-blur">
             <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary"><FileCheck className="h-6 w-6" /></div>

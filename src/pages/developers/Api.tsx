@@ -5,7 +5,7 @@ export default () => (
   <DocsLayout nav={devNav} title="API Reference" lede="REST endpoints over HTTPS, JSON in and out. All requests must be authenticated with a bearer token issued from your dashboard.">
     <div>
       <h2 className="text-[22px] font-semibold text-ink">Base URL</h2>
-      <CodeBlock lang="http" code={`https://api.novasafe.app/v1`} />
+      <CodeBlock lang="http" code={`https://mobile-api.novasafe.io/v1`} />
     </div>
     <div>
       <h2 className="text-[22px] font-semibold text-ink">Authentication</h2>
@@ -16,7 +16,7 @@ X-Novasafe-Version: 2026-01-15`} />
     </div>
     <div>
       <h2 className="text-[22px] font-semibold text-ink">Create a vault item</h2>
-      <CodeBlock lang="bash" code={`curl https://api.novasafe.app/v1/items \\
+      <CodeBlock lang="bash" code={`curl https://mobile-api.novasafe.io/v1/items \\
   -H "Authorization: Bearer ns_live_..." \\
   -H "Content-Type: application/json" \\
   -d '{

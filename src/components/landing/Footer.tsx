@@ -17,8 +17,8 @@ export const Footer = () => (
             Your digital life — sealed with zero-knowledge encryption.
             Only you can open it.
           </p>
-          <a href="mailto:support@novasafe.app" className="mt-4 inline-block font-mono text-[12.5px] text-primary hover:underline">
-            support@novasafe.app
+          <a href="mailto:support@novasafe.io" className="mt-4 inline-block font-mono text-[12.5px] text-primary hover:underline">
+            support@novasafe.io
           </a>
         </div>
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">

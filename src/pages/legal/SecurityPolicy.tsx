@@ -40,6 +40,6 @@ export default () => (
         <P>If we ever experience a security incident that affects customer data, we will notify affected customers without undue delay and publish a public post-mortem.</P>
       </> },
       { id: "testing", title: "Independent testing", body: <P>We engage independent security firms for an external penetration test at least once a year and for a focused review of any major new feature before launch. Summary reports are available to enterprise customers under NDA. We also run a private bug bounty programme — see the Responsible Disclosure policy.</P> },
-      { id: "contact", title: "Contact", body: <P>Report security issues to security@novasafe.app. Our PGP key is published at novasafe.app/.well-known/pgp.txt.</P> },
+      { id: "contact", title: "Contact", body: <P>Report security issues to security@novasafe.io. Our PGP key is published at novasafe.io/.well-known/pgp.txt.</P> },
     ]} />
 );

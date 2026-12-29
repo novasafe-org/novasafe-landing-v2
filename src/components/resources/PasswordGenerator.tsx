@@ -359,7 +359,7 @@ export function PasswordGenerator() {
               <Lock className="h-3.5 w-3.5" /> AES-256 · XChaCha20
             </span>
             <span className="flex items-center gap-2">
-              <Shield className="h-3.5 w-3.5" /> SOC 2 ready
+              <Shield className="h-3.5 w-3.5" /> Zero-knowledge design
             </span>
             <span className="flex items-center gap-2">
               <Fingerprint className="h-3.5 w-3.5" /> Zero-knowledge

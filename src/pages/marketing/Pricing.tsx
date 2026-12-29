@@ -121,8 +121,11 @@ const Pricing = () => {
           </div>
         </div>
         <div className="mx-auto mt-6 max-w-3xl rounded-2xl border border-border/60 bg-surface-1/60 p-4 text-center text-[12.5px] text-ink-soft">
-          AES-256-GCM end-to-end encryption · 30-day refund · Cancel anytime
+          AES-256-GCM end-to-end encryption · 30-day refund on monthly and yearly plans · Cancel anytime
         </div>
+        <p className="mx-auto mt-3 max-w-3xl text-center text-[12.5px] text-ink-soft">
+          Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders.
+        </p>
       </Section>
 
       <IncludedEveryPlanSection />

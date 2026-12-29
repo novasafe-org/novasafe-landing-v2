@@ -21,7 +21,7 @@ const Demo = ({ tab }: { tab: string }) => {
             <div>
               <label className="text-[11px] font-medium text-muted-foreground">Email</label>
               <div className="mt-1 flex items-center justify-between rounded-lg border border-primary/40 bg-primary/5 px-3 py-2 ring-2 ring-primary/15">
-                <span className="text-[13px] text-ink">team@novasafe.app</span>
+                <span className="text-[13px] text-ink">team@novasafe.io</span>
                 <span className="rounded bg-primary/15 px-1.5 py-0.5 text-[10px] font-semibold text-primary">Autofilled</span>
               </div>
             </div>

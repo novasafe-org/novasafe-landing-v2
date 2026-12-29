@@ -47,7 +47,7 @@ export const VaultPreview = () => {
             </div>
             <div className="flex items-center gap-1.5 rounded-md bg-secondary/70 px-2.5 py-1 text-[11px] font-mono text-muted-foreground">
               <Lock className="h-3 w-3 text-success" />
-              vault.novasafe.app
+              start.novasafe.io
             </div>
             <Wifi className="h-3.5 w-3.5 text-muted-foreground" />
           </div>

@@ -22,7 +22,7 @@ const Enterprise = () => (
         <div>
           <SectionHead align="left" eyebrow="Procurement" title="Built for security & legal teams." lede="Every artifact your reviewers will ask for — already prepared." />
           <CheckList items={[
-            "SOC 2 Type II + ISO 27001 reports",
+            "Security architecture and encryption documentation",
             "Standard DPA, BAA, and custom MSA",
             "Penetration test summary (annual)",
             "Architecture & threat model documentation",

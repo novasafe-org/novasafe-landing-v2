@@ -25,7 +25,7 @@ export default () => (
           </div>
         ))}
       </div>
-      <SectionHead align="left" title="Media inquiries" lede="press@novasafe.app · we reply within one business day." />
+      <SectionHead align="left" title="Media inquiries" lede="press@novasafe.io · we reply within one business day." />
     </Section>
   </PageShell>
 );

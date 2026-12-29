@@ -4,7 +4,7 @@ import { P, L } from "./_sections";
 export default () => (
   <LegalLayout
     title="Terms of Service"
-    updated="May 1, 2026"
+    updated="December 29, 2026"
     intro="These Terms of Service ('Terms') govern your access to and use of NovaSafe. By creating an account, downloading our applications, or otherwise using the service, you agree to be bound by these Terms. Please read them carefully — they describe what NovaSafe is, what you can expect from us, and what we expect from you."
     sections={[
       { id: "service", title: "The service", body: <>
@@ -13,7 +13,7 @@ export default () => (
       </> },
       { id: "eligibility", title: "Eligibility and accounts", body: <>
         <P>You must be at least 13 years old (or 16 in the European Economic Area) to use NovaSafe. By creating an account, you confirm that the information you provide is accurate and that you are authorized to agree to these Terms.</P>
-        <P>You are responsible for the activity that occurs under your account, for keeping your master password and any recovery materials safe, and for promptly notifying us at security@novasafe.app of any suspected unauthorized access. Because NovaSafe uses zero-knowledge encryption, we cannot recover your vault if you lose your master password and recovery key.</P>
+        <P>You are responsible for the activity that occurs under your account, for keeping your master password and any recovery materials safe, and for promptly notifying us at security@novasafe.io of any suspected unauthorized access. Because NovaSafe uses zero-knowledge encryption, we cannot recover your vault if you lose your master password and recovery key.</P>
       </> },
       { id: "acceptable", title: "Acceptable use", body: <>
         <P>You agree not to use the Service to:</P>
@@ -32,7 +32,8 @@ export default () => (
       </> },
       { id: "billing", title: "Subscriptions, billing and refunds", body: <>
         <P>Paid subscriptions renew automatically at the end of each billing period until cancelled. You can cancel at any time from your account settings; cancellation takes effect at the end of the current billing period.</P>
-        <P>Yearly subscriptions are fully refundable within 30 days of the initial charge. Monthly subscriptions are billed in advance and are non-refundable except as required by applicable law. Taxes, where applicable, are added at checkout.</P>
+        <P>Monthly and yearly subscriptions are fully refundable within 30 days of the charge. After 30 days, fees already paid are not refundable except where applicable law requires otherwise. Taxes, where applicable, are added at checkout.</P>
+        <P>Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and handles returns.</P>
       </> },
       { id: "warranty", title: "Warranties and disclaimers", body: <>
         <P>We provide the Service with reasonable care and skill. To the maximum extent permitted by law, the Service is provided "as is" and "as available", without warranties of any kind, whether express, implied, statutory, or otherwise, including any warranties of merchantability, fitness for a particular purpose, and non-infringement.</P>
@@ -42,8 +43,8 @@ export default () => (
       </> },
       { id: "termination", title: "Termination", body: <P>You may terminate your account at any time from your account settings. We may terminate or suspend your access to the Service if you materially breach these Terms, if we are required to do so by law, or if continued provision of the Service becomes impractical. On termination, you may export your data for a period of 30 days, after which it is permanently deleted as described in our Privacy Policy.</P> },
       { id: "changes", title: "Changes to these Terms", body: <P>We may update these Terms from time to time. When we make material changes, we will notify you by email and post a notice in the application at least 30 days before the changes take effect. Your continued use of the Service after the effective date constitutes acceptance of the updated Terms.</P> },
-      { id: "law", title: "Governing law and disputes", body: <P>These Terms are governed by the laws of the State of Delaware, without regard to its conflict-of-laws principles. Any dispute will be resolved exclusively in the state or federal courts located in Wilmington, Delaware, except where mandatory consumer protection law in your jurisdiction provides otherwise.</P> },
-      { id: "contact", title: "Contact", body: <P>Questions about these Terms can be sent to legal@novasafe.app or to NovaSafe Technologies, Inc., 548 Market Street, Suite 17000, San Francisco, CA 94104, United States.</P> },
+      { id: "law", title: "Governing law and disputes", body: <P>These Terms are governed by the laws of India. Any dispute will be resolved in the courts of India, except where mandatory consumer protection law in your jurisdiction provides otherwise.</P> },
+      { id: "contact", title: "Contact", body: <P>Questions about these Terms can be sent to legal@novasafe.io.</P> },
     ]}
   />
 );

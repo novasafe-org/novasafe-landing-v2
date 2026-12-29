@@ -6,10 +6,10 @@ export default () => (
     <div>
       <h2 className="text-[22px] font-semibold text-ink">Install</h2>
       <CodeBlock lang="bash" code={`# macOS / Linux
-curl -fsSL https://novasafe.app/install.sh | sh
+curl -fsSL https://novasafe.io/install.sh | sh
 
 # Windows (PowerShell)
-iwr https://novasafe.app/install.ps1 -useb | iex
+iwr https://novasafe.io/install.ps1 -useb | iex
 
 # Homebrew
 brew install novasafe/tap/novasafe`} />

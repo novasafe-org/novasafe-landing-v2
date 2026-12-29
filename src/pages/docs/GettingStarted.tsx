@@ -5,7 +5,7 @@ export default () => (
   <DocsLayout nav={docsNav} title="Getting started" lede="From sign-up to your first synced credential in under five minutes.">
     <div>
       <h2 className="text-[22px] font-semibold text-ink">1. Create an account</h2>
-      <p>Sign up at app.novasafe.app. Choose a strong master password — this is the only credential we cannot recover for you. NovaSafe will generate recovery codes during onboarding; print and store them somewhere safe.</p>
+      <p>Sign up at start.novasafe.io. Choose a strong master password — this is the only credential we cannot recover for you. NovaSafe will generate recovery codes during onboarding; print and store them somewhere safe.</p>
     </div>
     <div>
       <h2 className="text-[22px] font-semibold text-ink">2. Install on your devices</h2>

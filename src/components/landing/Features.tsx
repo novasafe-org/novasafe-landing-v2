@@ -63,7 +63,7 @@ const Demo = ({ tab }: { tab: string }) => {
           </div>
         </div>
         <div className="rounded-xl border border-dashed border-primary/40 bg-primary/5 p-3 text-[11px] text-ink-soft">
-          🔒 End-to-end encrypted share · expires in 24h · revoke anytime
+          🔒 Secure share · expires in 24h · revoke anytime
         </div>
       </div>
     );

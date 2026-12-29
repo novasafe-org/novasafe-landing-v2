@@ -13,7 +13,7 @@ const Security = () => (
     <Section className="!pt-0">
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {[
-          { icon: Lock, title: "AES-256-GCM encryption", desc: "Passwords, authenticator secrets, and cards are encrypted with AES-256-GCM before they are stored." },
+          { icon: Lock, title: "AES-256-GCM encryption", desc: "Our servers encrypt passwords, authenticator secrets, notes, and card numbers before storing them, using keys NovaSafe manages." },
           { icon: Globe, title: "Encrypted in transit", desc: "Traffic between NovaSafe apps and our servers is protected with TLS." },
           { icon: KeyRound, title: "Hashed account passwords", desc: "Your account password is stored as a salted bcrypt hash, not as readable text." },
           { icon: Fingerprint, title: "Biometric unlock", desc: "Open the Android app with fingerprint or face unlock on supported devices." },

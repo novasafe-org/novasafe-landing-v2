@@ -1,4 +1,4 @@
-# Why Most Password Managers Still Require Trust — And How NovaSafe Is Different
+# Why Most Password Managers Still Require Trust
 
 Passwords protect almost every part of our digital lives. From banking and email accounts to cloud storage and work applications, a single compromised password can expose sensitive information and cause significant damage.
 
@@ -36,15 +36,13 @@ Instead of focusing only on convenience, NovaSafe is designed with a security-fi
 
 Key principles include:
 
-### Zero-Knowledge Architecture
+### Being Clear About Trust
 
-Your encrypted vault data is designed so that only you can access it.
-
-NovaSafe servers should never have access to your master password or decrypted vault contents.
+NovaSafe is not a zero-knowledge service today. Our servers encrypt vault secrets using keys that NovaSafe manages, so using NovaSafe does require trusting us with those keys.
 
 ### Strong Encryption
 
-Sensitive data is encrypted before storage and transmission, reducing exposure risks even if infrastructure is compromised.
+Passwords, authenticator secrets, notes, and card numbers are encrypted with AES-256-GCM before they are stored, and connections use TLS.
 
 ### Cross-Platform Access
 

@@ -23,15 +23,15 @@ const freeFeatures = [
   "Up to 50 passwords & passkeys",
   "Single device",
   "Built-in authenticator",
-  "Zero-knowledge encryption",
+  "AES-256-GCM encrypted storage",
   "Browser extension",
 ];
 
 const proFeatures = [
   "Unlimited passwords, passkeys & notes",
   "Sync across every device",
-  "Secure sharing — end-to-end encrypted",
-  "Encrypted file attachments",
+  "Secure sharing",
+  "File attachments",
   "Priority support",
   "Early access to new features",
 ];
@@ -44,7 +44,7 @@ const matrix: Row[] = [
   { label: "Device sync", free: "1 device", pro: "Unlimited" },
   { label: "Authenticator", free: true, pro: true },
   { label: "Secure sharing", free: false, pro: true },
-  { label: "End-to-end encryption", free: true, pro: true },
+  { label: "Encrypted storage", free: true, pro: true },
   { label: "Cross-platform access", free: true, pro: true },
   { label: "Priority support", free: false, pro: true },
 ];
@@ -65,7 +65,7 @@ const Pricing = () => {
       <PageHero
         eyebrow="Pricing"
         title={<>Simple pricing. <span className="text-gradient-primary">Sealed by default.</span></>}
-        lede="Start free. Upgrade when you need unlimited everything. Zero-knowledge encryption included on every plan."
+        lede="Start free. Upgrade when you need unlimited everything. Encrypted storage is included on every plan."
       >
         <div className="flex items-center gap-1 rounded-full border border-border bg-card p-1 shadow-sm">
           {(["monthly","yearly"] as Cycle[]).map((c) => (
@@ -121,7 +121,7 @@ const Pricing = () => {
           </div>
         </div>
         <div className="mx-auto mt-6 max-w-3xl rounded-2xl border border-border/60 bg-surface-1/60 p-4 text-center text-[12.5px] text-ink-soft">
-          AES-256-GCM end-to-end encryption · 30-day refund on monthly and yearly plans · Cancel anytime
+          AES-256-GCM encrypted storage · 30-day refund on monthly and yearly plans · Cancel anytime
         </div>
         <p className="mx-auto mt-3 max-w-3xl text-center text-[12.5px] text-ink-soft">
           Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders.

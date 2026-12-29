@@ -5,7 +5,7 @@
  * crawlable HTML without client-side fetching.
  */
 
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -23,7 +23,7 @@ const FALLBACK = [
     category: "Security",
     title: "Why Most Password Managers Still Require Trust",
     excerpt:
-      "Most password managers ask you to trust their servers. NovaSafe is built on zero-knowledge security so your vault stays private — even from us.",
+      "Encrypted does not always mean private from the provider. The questions to ask any password manager, including NovaSafe.",
     readingTimeMinutes: 6,
   },
   {
@@ -35,14 +35,19 @@ const FALLBACK = [
     readingTimeMinutes: 5,
   },
   {
-    slug: "understanding-zero-knowledge-security",
+    slug: "what-is-zero-knowledge-encryption",
     category: "Engineering",
-    title: "Understanding Zero-Knowledge Security",
+    title: "What Is Zero-Knowledge Encryption?",
     excerpt:
-      "How encryption happens on your device before data ever reaches the cloud — and why that architecture is the foundation of modern password security.",
+      "What zero-knowledge encryption means, how it differs from server-side encryption, and which one NovaSafe uses today.",
     readingTimeMinutes: 7,
   },
 ];
+
+/** Posts rendered from this repo; their title and description win over the CMS copy. */
+const LOCAL_POSTS = new Map(
+  JSON.parse(readFileSync(resolve(projectRoot, "content/blogs/posts.json"), "utf8")).map((p) => [p.slug, p]),
+);
 
 function readingTimeMinutes(text) {
   const words = (text || "").trim().split(/\s+/).filter(Boolean).length;
@@ -70,7 +75,9 @@ async function fetchJournalPosts() {
     if (!posts.length) return FALLBACK;
 
     const mapped = posts.map((p) => {
+      const local = LOCAL_POSTS.get(p.slug);
       const excerpt =
+        local?.description?.trim() ||
         p.excerpt?.trim() ||
         p.seo_description?.trim() ||
         (p.content_markdown || "").replace(/[#*_`[\]]/g, "").slice(0, 160).trim() + "…";
@@ -79,7 +86,7 @@ async function fetchJournalPosts() {
       return {
         slug: p.slug,
         category,
-        title: p.title,
+        title: local?.title || p.title,
         excerpt,
         readingTimeMinutes: readingTimeMinutes(p.content_markdown || excerpt),
       };

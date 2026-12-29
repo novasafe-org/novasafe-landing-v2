@@ -31,7 +31,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "visibility",
     question: "Can NovaSafe see my passwords?",
     answer:
-      "No. NovaSafe uses a zero-knowledge security architecture. Your data is encrypted before it leaves your device, which means NovaSafe cannot access or read your passwords, secure notes or secrets.",
+      "Your passwords are encrypted with AES-256-GCM before they are stored, using keys that NovaSafe manages. That means our systems can decrypt them to show them to you when you sign in. NovaSafe is not a zero-knowledge service.",
     icon: Lock,
   },
   {
@@ -66,7 +66,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "breach",
     question: "What happens if NovaSafe servers are compromised?",
     answer:
-      "Because your vault is encrypted before it leaves your device, attackers would only obtain encrypted data that cannot be read without your credentials. Your password security stays intact.",
+      "Passwords, authenticator secrets, notes and card numbers are encrypted in our database, so a copy of the database alone would not reveal them. An attacker who also obtained our encryption keys could decrypt them. If an incident affects your data, we will notify you without undue delay.",
     icon: Shield,
   },
   {

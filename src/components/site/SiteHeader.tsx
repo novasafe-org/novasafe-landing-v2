@@ -20,7 +20,7 @@ const PRODUCT_ITEMS: NavDropdownItem[] = [
   {
     label: "Password Manager",
     href: "/features/password-manager",
-    desc: "Secure password storage with zero-knowledge encryption.",
+    desc: "Password storage with AES-256-GCM encryption.",
   },
   {
     label: "Security",

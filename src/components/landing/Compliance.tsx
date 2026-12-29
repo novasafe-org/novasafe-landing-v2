@@ -1,10 +1,10 @@
 import { Lock, Eye, ShieldCheck, FileCheck2, KeyRound, CreditCard } from "lucide-react";
 
 const items = [
-  { icon: Eye, k: "Zero-knowledge", v: "Server can't read your data — by design.", spec: "private by design" },
+  { icon: Eye, k: "New-device alerts", v: "Review sign-ins from devices you have not used before.", spec: "device trust" },
   { icon: Lock, k: "AES-256-GCM", v: "Authenticated encryption for stored vault secrets.", spec: "AES-256-GCM" },
-  { icon: ShieldCheck, k: "End-to-end encryption", v: "Sealed on device, sealed in transit, sealed at rest.", spec: "TLS" },
-  { icon: KeyRound, k: "You hold the keys", v: "Master key never leaves your device. Period.", spec: "no key escrow" },
+  { icon: ShieldCheck, k: "Encrypted in transit", v: "Traffic between NovaSafe apps and our servers is protected.", spec: "TLS" },
+  { icon: KeyRound, k: "Hashed account passwords", v: "Your account password is stored as a salted hash, not as readable text.", spec: "bcrypt" },
   { icon: FileCheck2, k: "Privacy controls", v: "Designed with GDPR principles in mind. NovaSafe does not claim SOC 2 or ISO 27001 certification.", spec: "not a certification" },
   { icon: CreditCard, k: "Payments by Paddle", v: "Web payments are handled by Paddle.com as Merchant of Record.", spec: "paddle.com" },
 ];
@@ -21,7 +21,7 @@ export const Compliance = () => {
             Security
           </span>
           <h2 className="mt-5 text-balance text-4xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-5xl">
-            Built so deeply secure, even we couldn't break in.
+            Clear about how your data is protected.
           </h2>
           <p className="mt-5 text-lg text-ink-soft">
             The protections behind your vault, in plain language.

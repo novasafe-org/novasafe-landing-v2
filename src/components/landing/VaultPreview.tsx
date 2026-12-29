@@ -73,7 +73,7 @@ export const VaultPreview = () => {
             <Key className="h-4 w-4" />
           </div>
           <div>
-            <div className="text-[11px] font-semibold text-ink">Master key</div>
+            <div className="text-[11px] font-semibold text-ink">Vault key</div>
             <div className="font-mono text-[10px] text-muted-foreground">AES-256-GCM</div>
           </div>
         </div>
@@ -109,8 +109,8 @@ export const VaultPreview = () => {
             <Shield className="h-4 w-4" />
           </div>
           <div>
-            <div className="text-[11px] font-semibold text-ink">Zero-knowledge proof</div>
-            <div className="text-[10px] text-muted-foreground">Verified just now · server can&apos;t read</div>
+            <div className="text-[11px] font-semibold text-ink">Vault encrypted</div>
+            <div className="text-[10px] text-muted-foreground">Stored with AES-256-GCM</div>
           </div>
         </div>
       </motion.div>

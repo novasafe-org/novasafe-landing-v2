@@ -12,7 +12,7 @@ export const FALLBACK_JOURNAL_POSTS: JournalPost[] = [
     slug: "why-most-password-managers-still-require-trust",
     category: "Security",
     title: "Why Most Password Managers Still Require Trust",
-    excerpt: "Most password managers ask you to trust their servers. NovaSafe is built on zero-knowledge security so your vault stays private — even from us.",
+    excerpt: "Encrypted does not always mean private from the provider. The questions to ask any password manager, including NovaSafe.",
     readingTimeMinutes: 6,
   },
   {
@@ -23,10 +23,10 @@ export const FALLBACK_JOURNAL_POSTS: JournalPost[] = [
     readingTimeMinutes: 5,
   },
   {
-    slug: "understanding-zero-knowledge-security",
+    slug: "what-is-zero-knowledge-encryption",
     category: "Engineering",
-    title: "Understanding Zero-Knowledge Security",
-    excerpt: "How encryption happens on your device before data ever reaches the cloud — and why that architecture is the foundation of modern password security.",
+    title: "What Is Zero-Knowledge Encryption?",
+    excerpt: "What zero-knowledge encryption means, how it differs from server-side encryption, and which one NovaSafe uses today.",
     readingTimeMinutes: 7,
   }
 ];
@@ -34,24 +34,24 @@ export const FALLBACK_JOURNAL_POSTS: JournalPost[] = [
 /** Latest published posts — embedded at build time for SEO/crawlers. */
 export const JOURNAL_POSTS: JournalPost[] = [
   {
-    slug: "why-most-password-managers-still-require-trust",
-    category: "Security",
-    title: "Why Most Password Managers Still Require Trust — And How NovaSafe Is Different",
-    excerpt: "Most password managers promise security, but they still require users to trust the provider. Learn how NovaSafe approaches password management with privacy, encryption, and zero-knowledge principles at its core.",
-    readingTimeMinutes: 3,
+    slug: "what-is-cybersecurity-and-how-does-it-work-2",
+    category: "Cybersecurity Fundamentals",
+    title: "What Is Cybersecurity and How Does It Work",
+    excerpt: "# What Is Cybersecurity and How Does It Work\n\nCybersecurity is the practice of protecting computers, accounts, networks, applications, and data from unauthorized access, disruption, theft, or damage.",
+    readingTimeMinutes: 9,
   },
   {
-    slug: "passwords-vs-passkeys-whats-actually-safer",
-    category: "Research",
-    title: "Passwords vs Passkeys: What's Actually Safer?",
-    excerpt: "Passkeys reduce phishing and credential theft, but migration matters. A practical look at when passkeys win and how to adopt them safely.",
+    slug: "what-is-zero-knowledge-encryption",
+    category: "Security",
+    title: "What Is Zero-Knowledge Encryption?",
+    excerpt: "Learn what zero-knowledge encryption really means, how it differs from server-side encryption, and which one NovaSafe uses today.",
     readingTimeMinutes: 5,
   },
   {
-    slug: "understanding-zero-knowledge-security",
-    category: "Engineering",
-    title: "Understanding Zero-Knowledge Security",
-    excerpt: "How encryption happens on your device before data ever reaches the cloud — and why that architecture is the foundation of modern password security.",
-    readingTimeMinutes: 7,
+    slug: "why-most-password-managers-still-require-trust",
+    category: "Security",
+    title: "Why Most Password Managers Still Require Trust",
+    excerpt: "Encrypted does not always mean private from the provider. The questions to ask any password manager, including NovaSafe.",
+    readingTimeMinutes: 3,
   }
 ];

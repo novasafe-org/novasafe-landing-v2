@@ -4,7 +4,7 @@ import { PasswordGenerator } from "@/components/resources/PasswordGenerator";
 
 const PAGE_TITLE = "Strong Password Generator — NovaSafe";
 const PAGE_DESCRIPTION =
-  "Generate strong, random passwords instantly with NovaSafe's secure online password generator. Everything runs in your browser — no tracking, no storage, zero knowledge.";
+  "Generate strong, random passwords instantly with NovaSafe's secure online password generator. Everything runs in your browser — generated passwords are not sent to NovaSafe.";
 
 export default function PasswordGeneratorPage() {
   useEffect(() => {
@@ -12,11 +12,11 @@ export default function PasswordGeneratorPage() {
     const meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute("content", PAGE_DESCRIPTION);
     return () => {
-      document.title = "NovaSafe — Zero-Knowledge Encrypted Vault for People & Teams";
+      document.title = "NovaSafe — Encrypted Password Manager";
       if (meta) {
         meta.setAttribute(
           "content",
-          "NovaSafe is a zero-knowledge vault for passwords, secrets and sensitive data. End-to-end encrypted on your device — only you hold the keys.",
+          "NovaSafe is a password manager for passwords, authenticator codes, secure notes and cards, with AES-256-GCM encrypted storage.",
         );
       }
     };

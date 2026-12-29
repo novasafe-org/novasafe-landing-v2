@@ -37,5 +37,9 @@
   {
     "slug": "api-security",
     "label": "API Security"
+  },
+  {
+    "slug": "identity-and-access-management",
+    "label": "Identity and Access Management"
   }
 ]

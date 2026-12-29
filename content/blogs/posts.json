@@ -1,5 +1,19 @@
 [
   {
+    "slug": "identity-lifecycle-management-from-joiner-to-leaver",
+    "title": "Identity Lifecycle Management From Joiner to Leaver",
+    "markdownFile": "identity-lifecycle-management-from-joiner-to-leaver.md",
+    "description": "A person’s access needs change throughout their relationship with an organization. New employees need accounts and role-appropriate access; people who change jobs need access adjusted; and departin…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "identity-and-access-management",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-29T03:30:59.612Z",
+    "updatedAt": "2026-12-29T03:30:59.612Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "api-security-posture-management",
     "title": "API Security Posture Management",
     "markdownFile": "api-security-posture-management.md",

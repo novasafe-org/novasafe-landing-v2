@@ -16,6 +16,6 @@ export default () => (
         <P>We do not use cookies for advertising. We do not embed third-party advertising tags. We do not sell or share information collected through cookies with advertising networks.</P>
       </> },
       { id: "manage", title: "Managing your preferences", body: <P>You can update your cookie preferences at any time from the cookie banner or from the privacy section of your account settings. Most browsers also allow you to block cookies entirely; if you do, the Service may not function as expected and you may not be able to sign in.</P> },
-      { id: "contact", title: "Contact", body: <P>Questions about this policy can be sent to privacy@novasafe.io.</P> },
+      { id: "contact", title: "Contact", body: <P>Questions about this policy can be sent to support@novasafe.io.</P> },
     ]} />
 );

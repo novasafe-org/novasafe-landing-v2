@@ -94,7 +94,7 @@ export const VaultPreview = () => {
         </div>
         <div className="mt-1.5 font-mono text-[10.5px] leading-relaxed text-ink-soft">
           <div>
-            <span className="text-muted-foreground">algo</span> = <span className="text-primary">XChaCha20</span>
+            <span className="text-muted-foreground">algo</span> = <span className="text-primary">AES-256-GCM</span>
           </div>
           <div>
             <span className="text-muted-foreground">kdf</span> = <span className="text-primary">argon2id</span>

@@ -75,8 +75,7 @@ const KEYWORD_CHIPS = [
 ] as const;
 
 const TRUST_BADGES = [
-  "Argon2id",
-  "XChaCha20-Poly1305",
+  "AES-256-GCM",
   "Zero-Knowledge Architecture",
   "End-to-End Encryption",
 ] as const;

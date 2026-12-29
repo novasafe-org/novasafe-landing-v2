@@ -1,5 +1,19 @@
 [
   {
+    "slug": "segregation-of-duties-in-iam",
+    "title": "Segregation of Duties in IAM",
+    "markdownFile": "segregation-of-duties-in-iam.md",
+    "description": "Segregation of duties SoD is the practice of dividing sensitive work among people or identities so that one actor cannot complete a high-impact process without appropriate independent involvement. …",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "identity-and-access-management",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-29T23:30:54.487Z",
+    "updatedAt": "2026-12-29T23:30:54.487Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "access-reviews-and-certification-workflows",
     "title": "Access Reviews and Certification Workflows",
     "markdownFile": "access-reviews-and-certification-workflows.md",

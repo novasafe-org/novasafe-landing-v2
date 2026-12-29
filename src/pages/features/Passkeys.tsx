@@ -16,7 +16,7 @@ export default () => <FeaturePage
   deepDiveTitle="Why passkeys win"
   deepDiveLede="Passwords are guessable, reusable, and phishable. Passkeys aren't."
   deepDivePoints={[
-    "Public key sent to the service; private key never leaves your device",
+    "The website only ever receives your public key",
     "Origin-bound — can't be tricked into signing for a lookalike domain",
     "No shared secret to leak in a breach",
     "Works offline; nothing to phish over email or SMS",

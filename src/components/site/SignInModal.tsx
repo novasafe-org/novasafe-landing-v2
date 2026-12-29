@@ -1,0 +1,118 @@
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { useSearchParams } from "react-router-dom";
+
+import { appConfig, buildLoginEmbedUrl } from "@/config";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
+
+type SignInOptions = {
+  next?: string;
+  ref?: string;
+};
+
+type SignInContextValue = {
+  open: boolean;
+  openSignIn: (options?: SignInOptions) => void;
+  closeSignIn: () => void;
+};
+
+const SignInContext = createContext<SignInContextValue | null>(null);
+
+function allowedRedirect(url: string): boolean {
+  try {
+    const candidate = new URL(url);
+    const allowed = [appConfig.urls.app, appConfig.urls.auth, appConfig.urls.landing].map(
+      (value) => new URL(value).origin,
+    );
+    return allowed.includes(candidate.origin);
+  } catch {
+    return false;
+  }
+}
+
+export function SignInProvider({ children }: { children: ReactNode }) {
+  const [params, setParams] = useSearchParams();
+  const open = params.get("signin") === "1";
+  const next = params.get("next") ?? undefined;
+  const ref = params.get("ref") ?? undefined;
+  const [embedSrc, setEmbedSrc] = useState<string | null>(null);
+
+  const openSignIn = useCallback(
+    (options?: SignInOptions) => {
+      const nextParams = new URLSearchParams(params);
+      nextParams.set("signin", "1");
+      if (options?.next) nextParams.set("next", options.next);
+      else nextParams.delete("next");
+      if (options?.ref) nextParams.set("ref", options.ref);
+      else nextParams.delete("ref");
+      setParams(nextParams, { replace: true });
+    },
+    [params, setParams],
+  );
+
+  const closeSignIn = useCallback(() => {
+    const nextParams = new URLSearchParams(params);
+    nextParams.delete("signin");
+    nextParams.delete("next");
+    nextParams.delete("ref");
+    setParams(nextParams, { replace: true });
+  }, [params, setParams]);
+
+  useEffect(() => {
+    if (!open) {
+      setEmbedSrc(null);
+      return;
+    }
+    setEmbedSrc(buildLoginEmbedUrl({ next, ref }));
+  }, [open, next, ref]);
+
+  useEffect(() => {
+    const onMessage = (event: MessageEvent) => {
+      if (event.origin !== new URL(appConfig.urls.auth).origin) return;
+      const data = event.data as { type?: string; url?: string } | null;
+      if (!data || data.type !== "novasafe-login-redirect" || typeof data.url !== "string") return;
+      if (!allowedRedirect(data.url)) return;
+      window.location.assign(data.url);
+    };
+    window.addEventListener("message", onMessage);
+    return () => window.removeEventListener("message", onMessage);
+  }, []);
+
+  const value = useMemo(
+    () => ({ open, openSignIn, closeSignIn }),
+    [open, openSignIn, closeSignIn],
+  );
+
+  return (
+    <SignInContext.Provider value={value}>
+      {children}
+      <Dialog open={open} onOpenChange={(nextOpen) => (nextOpen ? openSignIn({ next, ref }) : closeSignIn())}>
+        <DialogContent className="max-h-[90vh] w-[min(100%-1.5rem,560px)] max-w-[560px] overflow-hidden border-border bg-background p-0 pt-10 sm:rounded-2xl">
+          <DialogHeader className="sr-only">
+            <DialogTitle>Sign in</DialogTitle>
+            <DialogDescription>Sign in to NovaSafe with your existing account.</DialogDescription>
+          </DialogHeader>
+          {embedSrc ? (
+            <iframe
+              title="Sign in to NovaSafe"
+              src={embedSrc}
+              className="h-[min(78vh,640px)] w-full border-0 bg-background"
+              allow="publickey-credentials-get *"
+            />
+          ) : null}
+        </DialogContent>
+      </Dialog>
+    </SignInContext.Provider>
+  );
+}
+
+export function useSignIn() {
+  const value = useContext(SignInContext);
+  if (!value) throw new Error("useSignIn must be used within SignInProvider");
+  return value;
+}

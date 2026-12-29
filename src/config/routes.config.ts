@@ -35,9 +35,30 @@ function buildAuthUrlAt(path: AuthPath, options?: BuildOptions): string {
   return url.toString();
 }
 
-/** Login page on the auth project (e.g. `https://start.novasafe.io/login`). */
+/** Sign-in entry on this marketing site. Opens the sign-in modal. */
 export function buildLoginUrl(options?: BuildOptions): string {
-  return buildAuthUrlAt(AUTH_PATH.Login, options);
+  const params = new URLSearchParams();
+  params.set("signin", "1");
+  if (options?.next) params.set(authConfig.nextQueryKey, options.next);
+  if (options?.ref) params.set(authConfig.refQueryKey, options.ref);
+  if (options?.query) {
+    for (const [key, value] of Object.entries(options.query)) {
+      if (value == null || value === "" || key === "signin" || key === "embed") continue;
+      params.set(key, value);
+    }
+  }
+  return `/?${params.toString()}`;
+}
+
+/**
+ * Existing auth login form, loaded inside the landing modal.
+ * The form stays on the auth origin so server actions and CSRF keep working.
+ */
+export function buildLoginEmbedUrl(options?: BuildOptions): string {
+  return buildAuthUrlAt(AUTH_PATH.Login, {
+    ...options,
+    query: { ...options?.query, embed: "1" },
+  });
 }
 
 /** Free signup on the auth project (e.g. `https://start.novasafe.io/signup`). */
@@ -91,6 +112,7 @@ export function statusIncidentPath(slug: string): string {
 export const ROUTES = Object.freeze({
   paths: AUTH_PATH,
   buildLoginUrl,
+  buildLoginEmbedUrl,
   buildSignupUrl,
   buildSignupProUrl,
   buildAppUrl,

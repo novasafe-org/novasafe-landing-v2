@@ -17,7 +17,7 @@ const all = [
 
 const Features = () => (
   <PageShell>
-    <PageHero eyebrow="The product" title={<>One vault. <span className="text-gradient-primary">Every secret.</span></>} lede="NovaSafe is a single coherent system for the most sensitive data in your digital life — designed end-to-end by cryptographers and product designers." />
+    <PageHero eyebrow="The product" title={<>One vault. <span className="text-gradient-primary">Every secret.</span></>} lede="NovaSafe is a single coherent system for the most sensitive data in your digital life." />
     <Section className="!pt-0">
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {all.map((f) => {

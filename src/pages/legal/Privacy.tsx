@@ -68,15 +68,14 @@ export default () => (
         <P>Limited records — such as invoices and tax documents — are retained for the period required by applicable law, typically seven years.</P>
       </> },
       { id: "rights", title: "Your rights", body: <>
-        <P>Depending on your location, you may have the right to access, correct, export, or delete the personal data we hold about you, to object to certain processing, and to lodge a complaint with a supervisory authority. You can exercise most of these rights directly from your account settings. For everything else, write to privacy@novasafe.io and we will respond within 30 days.</P>
+        <P>Depending on your location, you may have the right to access, correct, export, or delete the personal data we hold about you, to object to certain processing, and to lodge a complaint with a supervisory authority. You can exercise most of these rights directly from your account settings. For everything else, write to support@novasafe.io and we will respond within 30 days.</P>
         <P>If you are a California resident, you also have the right to know what categories of personal information we collect and to opt out of "sales" or "sharing" as those terms are defined under the CCPA. NovaSafe does not sell or share personal information for cross-context behavioral advertising.</P>
       </> },
       { id: "transfers", title: "International transfers", body: <P>NovaSafe operates its primary infrastructure in India. When personal data is transferred outside its origin region, we rely on appropriate safeguards required by applicable law.</P> },
-      { id: "children", title: "Children", body: <P>NovaSafe is not directed to children under 13 (or 16 in the EEA), and we do not knowingly collect personal information from them. If you believe a child has provided us with personal information, please contact privacy@novasafe.io and we will delete it.</P> },
+      { id: "children", title: "Children", body: <P>NovaSafe is not directed to children under 13 (or 16 in the EEA), and we do not knowingly collect personal information from them. If you believe a child has provided us with personal information, please contact support@novasafe.io and we will delete it.</P> },
       { id: "changes", title: "Changes to this policy", body: <P>We may update this policy from time to time. When we make material changes, we will notify account holders by email and post a notice in the application at least 30 days before the changes take effect. Historical versions are archived and available on request.</P> },
       { id: "contact", title: "Contact us", body: <>
-        <P>Questions about this policy or your data can be sent to privacy@novasafe.io.</P>
-        <P>Our Data Protection Officer can be contacted at dpo@novasafe.io.</P>
+        <P>Questions about this policy or your data can be sent to support@novasafe.io.</P>
       </> },
     ]}
   />

@@ -1,4 +1,4 @@
-import { DocsLayout, CodeBlock } from "@/components/site/DocsLayout";
+import { DocsLayout } from "@/components/site/DocsLayout";
 import { docsNav } from "./_nav";
 
 export default () => (
@@ -9,19 +9,11 @@ export default () => (
     </div>
     <div>
       <h2 className="text-[22px] font-semibold text-ink">2. Install on your devices</h2>
-      <CodeBlock lang="bash" code={`# macOS
-brew install --cask novasafe
-
-# iOS / Android
-Available on the App Store and Google Play
-
-# Browser
-chrome.google.com/webstore/detail/novasafe`} />
+      <p>Install NovaSafe for Android from <a className="text-primary hover:underline" href="https://play.google.com/store/apps/details?id=io.novasafe.mobile">Google Play</a>, then sign in with the account you just created.</p>
     </div>
     <div>
       <h2 className="text-[22px] font-semibold text-ink">3. Import existing credentials</h2>
-      <p>Use the import wizard or run the CLI command. We support 1Password, LastPass, Bitwarden, Dashlane, Apple Keychain, and CSV.</p>
-      <CodeBlock lang="bash" code={`novasafe import --from=1password ./export.1pif`} />
+      <p>Export your logins from your current password manager as a CSV file, then import that file in NovaSafe.</p>
     </div>
     <div>
       <h2 className="text-[22px] font-semibold text-ink">4. Set up recovery</h2>

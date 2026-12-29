@@ -13,7 +13,7 @@ export default () => (
       </> },
       { id: "eligibility", title: "Eligibility and accounts", body: <>
         <P>You must be at least 13 years old (or 16 in the European Economic Area) to use NovaSafe. By creating an account, you confirm that the information you provide is accurate and that you are authorized to agree to these Terms.</P>
-        <P>You are responsible for the activity that occurs under your account, for keeping your master password and any recovery materials safe, and for promptly notifying us at security@novasafe.io of any suspected unauthorized access. Because NovaSafe uses zero-knowledge encryption, we cannot recover your vault if you lose your master password and recovery key.</P>
+        <P>You are responsible for the activity that occurs under your account, for keeping your master password and any recovery materials safe, and for promptly notifying us at support@novasafe.io of any suspected unauthorized access. Because NovaSafe uses zero-knowledge encryption, we cannot recover your vault if you lose your master password and recovery key.</P>
       </> },
       { id: "acceptable", title: "Acceptable use", body: <>
         <P>You agree not to use the Service to:</P>
@@ -44,7 +44,7 @@ export default () => (
       { id: "termination", title: "Termination", body: <P>You may terminate your account at any time from your account settings. We may terminate or suspend your access to the Service if you materially breach these Terms, if we are required to do so by law, or if continued provision of the Service becomes impractical. On termination, you may export your data for a period of 30 days, after which it is permanently deleted as described in our Privacy Policy.</P> },
       { id: "changes", title: "Changes to these Terms", body: <P>We may update these Terms from time to time. When we make material changes, we will notify you by email and post a notice in the application at least 30 days before the changes take effect. Your continued use of the Service after the effective date constitutes acceptance of the updated Terms.</P> },
       { id: "law", title: "Governing law and disputes", body: <P>These Terms are governed by the laws of India. Any dispute will be resolved in the courts of India, except where mandatory consumer protection law in your jurisdiction provides otherwise.</P> },
-      { id: "contact", title: "Contact", body: <P>Questions about these Terms can be sent to legal@novasafe.io.</P> },
+      { id: "contact", title: "Contact", body: <P>Questions about these Terms can be sent to support@novasafe.io.</P> },
     ]}
   />
 );

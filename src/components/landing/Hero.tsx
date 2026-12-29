@@ -69,9 +69,7 @@ export const Hero = () => {
           >
             <span>No credit card</span>
             <span className="h-1 w-1 rounded-full bg-border" />
-            <span>AES-256 · XChaCha20</span>
-            <span className="h-1 w-1 rounded-full bg-border" />
-            <span>Zero-knowledge by design</span>
+            <span>AES-256-GCM encryption</span>
           </div>
         </div>
 

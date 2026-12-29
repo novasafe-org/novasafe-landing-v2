@@ -37,13 +37,11 @@ export const CTA = () => (
               to={LANDING_ROUTES.contact}
               className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-6 py-3.5 text-[14.5px] font-semibold text-background transition-all hover:bg-white/10"
             >
-              Talk to security team
+              Contact us
             </Link>
           </div>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[12px] text-white/50">
             <span>Free for individuals</span>
-            <span className="h-1 w-1 rounded-full bg-white/30" />
-            <span>SSO on every plan</span>
             <span className="h-1 w-1 rounded-full bg-white/30" />
             <span>Cancel anytime</span>
           </div>

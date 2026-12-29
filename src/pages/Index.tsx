@@ -8,7 +8,6 @@ import { Ecosystem } from "@/components/landing/Ecosystem";
 import { JournalSection } from "@/components/landing/JournalSection";
 import { Compliance } from "@/components/landing/Compliance";
 import { FaqSection } from "@/components/landing/FaqSection";
-import { Stats } from "@/components/landing/Stats";
 import { CTA } from "@/components/landing/CTA";
 
 const Index = () => {
@@ -24,7 +23,6 @@ const Index = () => {
         <JournalSection />
         <Compliance />
         <FaqSection />
-        <Stats />
         <CTA />
       </main>
       <SiteFooter />

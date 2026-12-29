@@ -356,10 +356,7 @@ export function PasswordGenerator() {
 
           <div className="mx-auto mt-10 flex max-w-3xl flex-wrap items-center justify-center gap-x-8 gap-y-2 text-xs text-muted-foreground">
             <span className="flex items-center gap-2">
-              <Lock className="h-3.5 w-3.5" /> AES-256 · XChaCha20
-            </span>
-            <span className="flex items-center gap-2">
-              <Shield className="h-3.5 w-3.5" /> Zero-knowledge design
+              <Lock className="h-3.5 w-3.5" /> AES-256-GCM
             </span>
             <span className="flex items-center gap-2">
               <Fingerprint className="h-3.5 w-3.5" /> Zero-knowledge
@@ -480,7 +477,7 @@ export function PasswordGenerator() {
               { icon: Terminal, title: "SSH & API keys", body: "A dedicated vault for infrastructure secrets and developer credentials.", href: LANDING_ROUTES.features },
               { icon: Globe, title: "Encrypted sync", body: "Every device stays in sync — over an end-to-end encrypted channel.", href: LANDING_ROUTES.features },
               { icon: Puzzle, title: "Browser extension", body: "One-click autofill in Chrome, Safari, Firefox, Arc, and Edge.", href: LANDING_ROUTES.features },
-              { icon: Smartphone, title: "Mobile apps", body: "Native iOS and Android with Face ID and biometric unlock.", href: LANDING_ROUTES.features },
+              { icon: Smartphone, title: "Mobile apps", body: "NovaSafe for Android, with biometric unlock.", href: LANDING_ROUTES.features },
               { icon: Zap, title: "Cross-device access", body: "Your vault opens the same on every device you own.", href: LANDING_ROUTES.features },
               { icon: Building2, title: "Enterprise-ready", body: "SSO, SCIM, and audit logs for teams. Coming soon.", href: LANDING_ROUTES.pricing },
             ].map((f) => (

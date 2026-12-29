@@ -13,11 +13,9 @@ const groups: { t: string; l: { label: string; href: string }[] }[] = [
     { label: "Secure Sharing", href: "/features/secure-sharing" },
   ]},
   { t: "Developers", l: [
-    { label: "API Reference", href: "/developers/api" },
     { label: "Documentation", href: "/docs" },
     { label: "Getting Started", href: "/docs/getting-started" },
     { label: "Migration", href: "/docs/migration" },
-    { label: "CLI", href: "/developers/cli" },
     { label: "Changelog", href: "/changelog" },
     { label: "Status", href: "/status" },
   ]},

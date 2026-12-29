@@ -49,7 +49,7 @@ const nodes: EcosystemNode[] = [
     icon: Smartphone,
     label: "Mobile Apps",
     platforms: "iPhone · Android",
-    description: "Unlock with Face ID and biometrics.",
+    description: "Unlock with fingerprint or face recognition.",
     angle: -18,
     depth: 85,
   },

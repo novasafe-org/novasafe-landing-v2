@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.31
+
+### Changed
+
+Remove Argon2id label from the homepage vault preview
+
 ## v1.1.30
 
 ### Changed

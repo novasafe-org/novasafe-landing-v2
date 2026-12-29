@@ -4,6 +4,7 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { FeatureFlagsProvider } from "@/lib/feature-flags";
+import { SignInProvider } from "@/components/site/SignInModal";
 import Index from "./pages/Index.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
@@ -56,6 +57,7 @@ const App = () => (
         <Toaster />
         <Sonner />
         <BrowserRouter>
+          <SignInProvider>
           <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/demo" element={<DemoPage />} />
@@ -111,6 +113,7 @@ const App = () => (
 
           <Route path="*" element={<NotFound />} />
         </Routes>
+          </SignInProvider>
       </BrowserRouter>
       </TooltipProvider>
     </FeatureFlagsProvider>

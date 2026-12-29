@@ -16,6 +16,7 @@ export {
   LANDING_ROUTES,
   statusIncidentPath,
   buildLoginUrl,
+  buildLoginEmbedUrl,
   buildSignupUrl,
   buildSignupProUrl,
   buildAppUrl,

@@ -4,7 +4,8 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Logo } from "@/components/landing/Logo";
 import { cn } from "@/lib/utils";
 import { ChevronDown, Menu, X } from "lucide-react";
-import { LANDING_ROUTES, buildLoginUrl } from "@/config";
+import { LANDING_ROUTES } from "@/config";
+import { useSignIn } from "@/components/site/SignInModal";
 import { useFeatureFlag } from "@/lib/feature-flags";
 import { inkCtaButtonClass, InkCtaArrow } from "@/components/site/primitives";
 
@@ -107,6 +108,7 @@ export const SiteHeader = () => {
   const [mobile, setMobile] = useState(false);
   const [mobileProductOpen, setMobileProductOpen] = useState(false);
   const [mobileResourcesOpen, setMobileResourcesOpen] = useState(false);
+  const { openSignIn } = useSignIn();
   const productMenuRef = useRef<HTMLLIElement>(null);
   const resourcesMenuRef = useRef<HTMLLIElement>(null);
   const location = useLocation();
@@ -273,12 +275,13 @@ export const SiteHeader = () => {
         </ul>
 
         <div className="flex items-center gap-2">
-          <a
-            href={buildLoginUrl({ ref: "header" })}
+          <button
+            type="button"
+            onClick={() => openSignIn({ ref: "header" })}
             className="hidden rounded-lg px-3 py-1.5 text-[13.5px] font-medium text-ink-soft hover:text-ink sm:block"
           >
             Sign in
-          </a>
+          </button>
           <Link to={LANDING_ROUTES.pricing} className={inkCtaButtonClass()}>
             Get started
             <InkCtaArrow />
@@ -384,12 +387,16 @@ export const SiteHeader = () => {
                 </Link>
               ))}
 
-              <a
-                href={buildLoginUrl({ ref: "header_mobile" })}
-                className="block rounded-lg px-2 py-3 text-[14px] font-medium text-ink-soft hover:bg-secondary"
+              <button
+                type="button"
+                onClick={() => {
+                  closeMobile();
+                  openSignIn({ ref: "header_mobile" });
+                }}
+                className="block w-full rounded-lg px-2 py-3 text-left text-[14px] font-medium text-ink-soft hover:bg-secondary"
               >
                 Sign in
-              </a>
+              </button>
               <Link
                 to={LANDING_ROUTES.pricing}
                 onClick={closeMobile}

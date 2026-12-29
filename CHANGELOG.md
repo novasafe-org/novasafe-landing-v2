@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.28
+
+### Changed
+
+Fix Paddle review risks on legal, pricing, and certification copy
+
 ## v1.1.27
 
 ### Changed

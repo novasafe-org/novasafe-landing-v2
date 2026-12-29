@@ -74,7 +74,7 @@ export const VaultPreview = () => {
           </div>
           <div>
             <div className="text-[11px] font-semibold text-ink">Master key</div>
-            <div className="font-mono text-[10px] text-muted-foreground">derived · argon2id</div>
+            <div className="font-mono text-[10px] text-muted-foreground">AES-256-GCM</div>
           </div>
         </div>
         <div className="mt-2 h-1 w-full overflow-hidden rounded-full bg-secondary">
@@ -95,9 +95,6 @@ export const VaultPreview = () => {
         <div className="mt-1.5 font-mono text-[10.5px] leading-relaxed text-ink-soft">
           <div>
             <span className="text-muted-foreground">algo</span> = <span className="text-primary">AES-256-GCM</span>
-          </div>
-          <div>
-            <span className="text-muted-foreground">kdf</span> = <span className="text-primary">argon2id</span>
           </div>
         </div>
       </motion.div>

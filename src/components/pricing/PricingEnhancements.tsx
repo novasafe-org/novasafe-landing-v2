@@ -1,11 +1,5 @@
 import {
   Code2,
-  FileText,
-  Fingerprint,
-  RotateCcw,
-  Share2,
-  ShieldCheck,
-  Smartphone,
   Users,
   Building2,
   ClipboardList,
@@ -66,7 +60,7 @@ export function WhoItsForSection() {
             Built for modern <span className="text-gradient-primary">digital security.</span>
           </>
         }
-        lede="NovaSafe helps individuals securely manage passwords today, while laying the foundation for passkeys, authentication and broader identity security in future releases."
+        lede="NovaSafe helps individuals store passwords, passkeys, authenticator codes, and secure notes in one encrypted vault."
       />
       <div className="mx-auto grid max-w-5xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {audiences.map((audience) => {
@@ -153,31 +147,6 @@ type RoadmapItem = {
 
 const ROADMAP: RoadmapItem[] = [
   {
-    icon: Fingerprint,
-    title: "Passkey Manager",
-    description: "Passwordless sign-in with modern passkey support across your accounts.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Authenticator",
-    description: "Built-in two-factor codes for stronger account protection.",
-  },
-  {
-    icon: FileText,
-    title: "Secure Notes",
-    description: "Private notes stored inside your encrypted vault.",
-  },
-  {
-    icon: RotateCcw,
-    title: "Recovery Codes",
-    description: "Backup and recovery options when you need them most.",
-  },
-  {
-    icon: Share2,
-    title: "Secure Sharing",
-    description: "Share credentials safely without exposing plaintext secrets.",
-  },
-  {
     icon: Users,
     title: "Team Vaults",
     description: "Collaborative vaults with controlled access for teams.",
@@ -191,11 +160,6 @@ const ROADMAP: RoadmapItem[] = [
     icon: ClipboardList,
     title: "Audit Logs",
     description: "Visibility into vault activity for security and compliance.",
-  },
-  {
-    icon: Smartphone,
-    title: "Mobile Apps",
-    description: "Native mobile access to your encrypted vault on the go.",
   },
 ];
 
@@ -221,7 +185,7 @@ export function RoadmapSection() {
             What we&apos;re building <span className="text-gradient-primary">next.</span>
           </>
         }
-        lede="NovaSafe starts with password management and is expanding into a complete digital identity security platform."
+        lede="The Free and Pro features listed above are available now. Additional team and business controls are planned separately."
       />
       <div className="mx-auto grid max-w-5xl gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {visibleRoadmap.map((item) => {
@@ -270,9 +234,9 @@ export function PricingSeoContent() {
             compromising privacy — your data stays under your control.
           </p>
           <p>
-            As NovaSafe evolves, support for passkeys, authenticators, secure notes, recovery codes,
-            secure sharing and team collaboration will expand the platform into a complete digital
-            identity security solution.
+            Free and Pro include passwords, passkeys, authenticator codes, and secure notes. Pro adds
+            unlimited items, sync across devices, and secure sharing. Team collaboration is planned
+            separately and is not part of the current Free or Pro plans.
           </p>
         </div>
       </div>

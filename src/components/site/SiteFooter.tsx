@@ -78,7 +78,7 @@ export const SiteFooter = () => {
 
       <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-border/70 pt-6 sm:flex-row sm:items-center">
         <div className="text-[12px] text-muted-foreground">
-          <div>© 2026 NovaSafe Technologies Pvt. Ltd. All rights reserved.</div>
+          <div>© 2026 NovaSafe Technologies, Inc. All rights reserved.</div>
           {build ? (
             <div className="mt-1 font-mono text-[10.5px] text-muted-foreground/80">
               Version {build.version}

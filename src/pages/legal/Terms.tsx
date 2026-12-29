@@ -9,7 +9,7 @@ export default () => (
     sections={[
       { id: "service", title: "The service", body: <>
         <P>NovaSafe provides encrypted vaults for credentials, passkeys, secure notes, and related sensitive data, together with the desktop, mobile, browser, and web applications used to access them (the "Service"). NovaSafe is operated by NovaSafe Technologies, Inc. ("NovaSafe", "we", "us").</P>
-        <P>The Service is provided on a subscription basis. The features included in each plan, and the price for each plan, are described at novasafe.app/pricing. We may add, modify, or remove features over time; where a change is materially adverse to you, we will notify you in advance.</P>
+        <P>The Service is provided on a subscription basis. The features included in each plan, and the price for each plan, are described at novasafe.io/pricing. We may add, modify, or remove features over time; where a change is materially adverse to you, we will notify you in advance.</P>
       </> },
       { id: "eligibility", title: "Eligibility and accounts", body: <>
         <P>You must be at least 13 years old (or 16 in the European Economic Area) to use NovaSafe. By creating an account, you confirm that the information you provide is accurate and that you are authorized to agree to these Terms.</P>

@@ -2,7 +2,7 @@ import { Lock, Eye, ShieldCheck, FileCheck2, KeyRound, Globe2 } from "lucide-rea
 
 const items = [
   { icon: Eye, k: "Zero-knowledge", v: "Server can't read your data — by design.", spec: "argon2id · per-user key" },
-  { icon: Lock, k: "AES-256 + XChaCha20", v: "Modern, audited cryptography in every layer.", spec: "FIPS-aligned primitives" },
+  { icon: Lock, k: "AES-256 + XChaCha20", v: "Modern cryptography in every layer.", spec: "AES-256 · XChaCha20" },
   { icon: ShieldCheck, k: "End-to-end encryption", v: "Sealed on device, sealed in transit, sealed at rest.", spec: "TLS 1.3 · pinned" },
   { icon: KeyRound, k: "You hold the keys", v: "Master key never leaves your device. Period.", spec: "no key escrow" },
   { icon: FileCheck2, k: "Privacy controls", v: "Designed with GDPR principles in mind. NovaSafe does not claim SOC 2 or ISO 27001 certification.", spec: "not a certification" },

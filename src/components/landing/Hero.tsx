@@ -16,7 +16,7 @@ export const Hero = () => {
           <div className="animate-fade-up inline-flex items-center gap-2 rounded-full border border-border/80 bg-card/60 px-3 py-1 text-[12px] font-medium text-ink-soft shadow-sm backdrop-blur">
             <span className="flex h-1.5 w-1.5 rounded-full bg-success animate-pulse-glow" />
             <ShieldCheck className="h-3.5 w-3.5 text-primary" />
-            Zero-knowledge architecture · audited
+            Zero-knowledge architecture
           </div>
 
           <h1

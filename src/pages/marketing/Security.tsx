@@ -54,18 +54,12 @@ const Security = () => (
           ]} />
         </div>
         <div className="relative rounded-3xl border border-border/70 bg-card/70 p-8 backdrop-blur">
-          <div className="flex items-center gap-2 text-[12px] font-mono uppercase tracking-wider text-ink-soft"><Server className="h-3.5 w-3.5" /> /api/v1/audit</div>
+          <div className="flex items-center gap-2 text-[12px] font-mono uppercase tracking-wider text-ink-soft"><Server className="h-3.5 w-3.5" /> /api/v1/crypto</div>
           <pre className="mt-4 overflow-x-auto rounded-xl bg-surface-2 p-4 font-mono text-[12.5px] text-ink">{`{
   "encryption":  "AES-256-GCM",
   "kdf":         "Argon2id",
-  "tls":         "TLS 1.3 + mTLS",
-  "key_wrap":    "X25519",
-  "audits": [
-    { "soc2_type_ii": "2025-Q1", "auditor": "EY" },
-    { "iso_27001":    "2024-09", "scope": "global" }
-  ],
-  "open_source":  true,
-  "reproducible": true
+  "tls":         "TLS 1.3",
+  "key_wrap":    "X25519"
 }`}</pre>
         </div>
       </div>

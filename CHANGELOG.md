@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.26
+
+### Changed
+
+Fix landing build when the header renders without the sign-in provider
+
 ## v1.1.25
 
 ### Changed

@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.25
+
+### Changed
+
+Open sign-in in a modal with the existing login form
+
 ## v1.1.24
 
 ### Changed

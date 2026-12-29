@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.27
+
+### Changed
+
+Fix pricing copy, legal name, and sign-in modal
+
 ## v1.1.26
 
 ### Changed

@@ -14,8 +14,7 @@ export const Footer = () => (
         <div>
           <Logo />
           <p className="mt-4 max-w-xs text-[13.5px] leading-relaxed text-ink-soft">
-            Your digital life — sealed with zero-knowledge encryption.
-            Only you can open it.
+            Your passwords, codes and notes in one encrypted vault.
           </p>
           <a href="mailto:support@novasafe.io" className="mt-4 inline-block font-mono text-[12.5px] text-primary hover:underline">
             support@novasafe.io

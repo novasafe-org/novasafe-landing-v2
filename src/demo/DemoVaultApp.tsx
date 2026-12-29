@@ -314,7 +314,7 @@ export function DemoVaultApp({ variant = "full", className, defaultSelectedId }:
               </div>
             ) : null}
             <div className="flex items-center justify-between border-t border-dashed border-border/80 px-3 py-1.5 text-[9px] text-muted-foreground">
-              <span className="font-mono">e2e encrypted · zero-knowledge</span>
+              <span className="font-mono">aes-256-gcm</span>
               <span className="font-medium text-success">● synced</span>
             </div>
           </section>
@@ -455,7 +455,7 @@ export function DemoVaultApp({ variant = "full", className, defaultSelectedId }:
 
                   <div className="flex shrink-0 items-center justify-between border-t border-border/60 px-6 py-3 text-[11px] text-muted-foreground lg:px-8">
                     <span className="inline-flex items-center gap-1">
-                      <Lock className="h-3 w-3" /> End-to-end encrypted
+                      <Lock className="h-3 w-3" /> Encrypted storage
                     </span>
                     <div className="flex gap-2">
                       <button type="button" className="inline-flex items-center gap-1 rounded-md border border-border px-2 py-1 hover:bg-secondary">

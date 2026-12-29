@@ -124,7 +124,7 @@ export function PasswordGenerator() {
           <div className="mx-auto max-w-3xl animate-fade-in text-center">
             <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-card/70 px-3 py-1.5 text-xs font-medium text-primary shadow-sm backdrop-blur">
               <Sparkles className="h-3.5 w-3.5" />
-              Runs entirely in your browser · Zero-knowledge
+              Runs entirely in your browser
             </div>
             <h1 className="mt-6 text-4xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-6xl md:text-[68px]">
               Generate strong passwords{" "}
@@ -359,9 +359,6 @@ export function PasswordGenerator() {
               <Lock className="h-3.5 w-3.5" /> AES-256-GCM
             </span>
             <span className="flex items-center gap-2">
-              <Fingerprint className="h-3.5 w-3.5" /> Zero-knowledge
-            </span>
-            <span className="flex items-center gap-2">
               <Sparkles className="h-3.5 w-3.5" /> No credit card
             </span>
           </div>
@@ -412,7 +409,7 @@ export function PasswordGenerator() {
             <EduCard
               n="06"
               title="Storage is a solved problem"
-              body="A zero-knowledge password manager encrypts everything on your device before it syncs. Only you hold the key that unlocks it."
+              body="A password manager keeps each unique password in encrypted storage, so you do not have to remember them all."
             />
           </div>
         </div>
@@ -462,20 +459,20 @@ export function PasswordGenerator() {
               A home for the passwords you just created.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-ink-soft sm:text-lg">
-              Generating a strong password is step one. Storing it in a vault only you can open is step two.
+              Generating a strong password is step one. Storing it in an encrypted vault is step two.
             </p>
           </div>
 
           <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { icon: Lock, title: "Zero-knowledge encryption", body: "Everything is encrypted on your device before it leaves. We literally can't read your vault.", href: LANDING_ROUTES.security },
+              { icon: Lock, title: "Encrypted storage", body: "Vault secrets are encrypted with AES-256-GCM before they are stored.", href: LANDING_ROUTES.security },
               { icon: KeyRound, title: "Passwords", body: "Autofill across every device. Import from any manager in one click.", href: "/features/password-manager" },
               { icon: Fingerprint, title: "Passkeys", body: "Store and sync FIDO2 passkeys alongside your passwords.", href: "/features/passkeys" },
               { icon: Shield, title: "Authenticator", body: "Built-in TOTP codes so 2FA lives right next to the account it protects.", href: LANDING_ROUTES.features },
               { icon: StickyNote, title: "Secure notes", body: "Encrypted notes for recovery codes, WiFi passwords, and anything private.", href: LANDING_ROUTES.features },
               { icon: CreditCard, title: "Payment cards", body: "Autofill checkout without exposing your card details to a website.", href: LANDING_ROUTES.features },
               { icon: Terminal, title: "SSH & API keys", body: "A dedicated vault for infrastructure secrets and developer credentials.", href: LANDING_ROUTES.features },
-              { icon: Globe, title: "Encrypted sync", body: "Every device stays in sync — over an end-to-end encrypted channel.", href: LANDING_ROUTES.features },
+              { icon: Globe, title: "Encrypted sync", body: "Every device stays in sync — over a TLS-encrypted connection.", href: LANDING_ROUTES.features },
               { icon: Puzzle, title: "Browser extension", body: "One-click autofill in Chrome, Safari, Firefox, Arc, and Edge.", href: LANDING_ROUTES.features },
               { icon: Smartphone, title: "Mobile apps", body: "NovaSafe for Android, with biometric unlock.", href: LANDING_ROUTES.features },
               { icon: Zap, title: "Cross-device access", body: "Your vault opens the same on every device you own.", href: LANDING_ROUTES.features },
@@ -513,8 +510,7 @@ export function PasswordGenerator() {
                 Ready to keep every password secure?
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg">
-                Create your free NovaSafe vault. Import your existing passwords in seconds — encrypted end-to-end, only
-                you can open it.
+                Create your free NovaSafe vault. Import your existing passwords from a CSV file.
               </p>
               <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <a
@@ -530,7 +526,7 @@ export function PasswordGenerator() {
                   <Puzzle className="h-4 w-4" /> Explore features
                 </Link>
               </div>
-              <p className="mt-6 text-xs text-muted-foreground">Free forever · No credit card · End-to-end encrypted</p>
+              <p className="mt-6 text-xs text-muted-foreground">Free plan · No credit card required</p>
             </div>
           </div>
         </div>

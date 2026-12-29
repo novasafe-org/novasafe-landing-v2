@@ -30,6 +30,15 @@ const dryRun = process.env.SYNC_BLOG_DRY_RUN === "1" || process.env.SYNC_BLOG_DR
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
+/**
+ * Posts corrected in this repo. The CMS copies still say NovaSafe is zero-knowledge, which is wrong,
+ * so the sync keeps the repo version. Remove a slug once its CMS copy has been corrected.
+ */
+const REPO_OWNED_SLUGS = new Set([
+  "what-is-zero-knowledge-encryption",
+  "why-most-password-managers-still-require-trust",
+]);
+
 function assertSlug(slug) {
   if (!SLUG_RE.test(slug || "")) throw new Error(`Invalid blog slug: ${slug}`);
 }
@@ -178,6 +187,11 @@ async function main() {
   for (const post of posts) {
     const catSlug = post.category_id ? categoryIdToSlug.get(post.category_id) : undefined;
     if (catSlug) usedCategorySlugs.add(catSlug);
+    const pinned = REPO_OWNED_SLUGS.has(post.slug) ? previousBySlug.get(post.slug) : undefined;
+    if (pinned) {
+      manifest.push(pinned);
+      continue;
+    }
     const entry = buildManifestPost(post, catSlug, previousBySlug);
     manifest.push(entry);
 

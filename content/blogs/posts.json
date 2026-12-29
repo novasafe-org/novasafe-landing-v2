@@ -2705,7 +2705,7 @@
     "slug": "what-is-zero-knowledge-encryption",
     "title": "What Is Zero-Knowledge Encryption?",
     "markdownFile": "what-is-zero-knowledge-encryption.md",
-    "description": "Learn what zero-knowledge encryption really means, how it protects your passwords, passkeys and sensitive data, and why NovaSafe is built so that only you—not even us—can access your vault.",
+    "description": "Learn what zero-knowledge encryption really means, how it differs from server-side encryption, and which one NovaSafe uses today.",
     "featuredImage": "http://admin-api.novasafe.io/api/v1/media/22365873ffa6f1ae8a023563",
     "tags": [
       "encryption",
@@ -2721,9 +2721,9 @@
   },
   {
     "slug": "why-most-password-managers-still-require-trust",
-    "title": "Why Most Password Managers Still Require Trust — And How NovaSafe Is Different",
+    "title": "Why Most Password Managers Still Require Trust",
     "markdownFile": "why-most-password-managers-still-require-trust.md",
-    "description": "Most password managers promise security, but they still require users to trust the provider. Learn how NovaSafe approaches password management with privacy, encryption, and zero-knowledge principles at its core.",
+    "description": "Encrypted does not always mean private from the provider. The questions to ask any password manager, including NovaSafe.",
     "featuredImage": "https://images.unsplash.com/photo-1555949963-aa79dcee981c",
     "tags": [
       "password-managers",

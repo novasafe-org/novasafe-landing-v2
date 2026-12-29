@@ -98,8 +98,8 @@ export function WhoItsForSection() {
 }
 
 const INCLUDED_FEATURES = [
-  "Zero-knowledge architecture",
-  "End-to-end encryption",
+  "AES-256-GCM encrypted storage",
+  "TLS in transit",
   "Strong password generator",
   "Browser extension support",
   "Password health monitoring",
@@ -224,8 +224,7 @@ export function PricingSeoContent() {
         <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-ink-soft sm:text-[16px]">
           <p>
             NovaSafe is a secure password manager built to protect your digital identity with
-            zero-knowledge security and end-to-end encryption. As a privacy-first security platform,
-            every account starts with the same foundation of password protection and encrypted vault
+            AES-256-GCM encrypted storage. Every account starts with the same foundation of password protection and encrypted vault
             storage.
           </p>
           <p>

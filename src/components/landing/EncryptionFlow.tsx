@@ -14,31 +14,31 @@ import { cn } from "@/lib/utils";
 const TRUST_CARDS = [
   {
     title: "Encrypted Storage",
-    description: "NovaSafe stores encrypted data only — your password manager vault never holds readable secrets.",
+    description: "Passwords, authenticator secrets, notes, and card numbers are encrypted before they are stored.",
     icon: Shield,
   },
   {
-    title: "Zero Knowledge",
-    description: "NovaSafe cannot read your vault contents. Passkeys, secure notes, and cards stay private.",
+    title: "AES-256-GCM",
+    description: "Stored secrets use authenticated encryption, which also detects tampering.",
     icon: Lock,
   },
   {
-    title: "You Own The Keys",
-    description: "Only you control access to your secure vault, authenticator codes, and recovery codes.",
+    title: "Account Protection",
+    description: "Biometric unlock on mobile and alerts when a new device signs in.",
     icon: KeyRound,
   },
   {
-    title: "Breach Protection",
-    description: "Even if servers are compromised, your vault remains unreadable thanks to end-to-end encryption.",
+    title: "Encrypted In Transit",
+    description: "Connections between NovaSafe apps and our servers are protected with TLS.",
     icon: Server,
   },
 ] as const;
 
 const flowSteps = [
-  { label: "Your Data", icon: Smartphone, sub: "Passwords, passkeys, notes & cards" },
-  { label: "Encrypted", icon: null, sub: "Locked before it leaves you" },
-  { label: "NovaSafe Cloud", icon: Cloud, sub: "Encrypted data only" },
-  { label: "Your Devices", icon: Monitor, sub: "Unlocked by you alone" },
+  { label: "Your Data", icon: Smartphone, sub: "Passwords, codes, notes & cards" },
+  { label: "Protected", icon: null, sub: "Sent over TLS" },
+  { label: "NovaSafe Cloud", icon: Cloud, sub: "Secrets encrypted for storage" },
+  { label: "Your Devices", icon: Monitor, sub: "Available when you sign in" },
 ];
 
 const cardVariants = {
@@ -162,20 +162,19 @@ export const EncryptionFlow = () => {
           <p className="flex justify-center">
             <span className="inline-flex items-center gap-2 rounded-full border border-border/80 bg-card px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-primary shadow-sm">
               <Lock className="h-3.5 w-3.5 shrink-0" strokeWidth={2} aria-hidden />
-              Zero-knowledge security
+              Security
             </span>
           </p>
           <h2
             id="trust-layer-heading"
             className="mt-5 text-balance text-[32px] font-semibold leading-[1.08] tracking-tight text-ink sm:text-5xl"
           >
-            Only you can unlock your vault.
+            How your vault is protected.
           </h2>
           <p className="mt-5 text-balance text-[16px] leading-relaxed text-ink-soft sm:text-lg">
-            Your passwords, passkeys, secure notes, payment cards, SSH keys, recovery codes, and
-            authenticator secrets are protected with end-to-end encryption before they leave your device.
-            NovaSafe cannot see, access, or recover your data — a true zero-knowledge password manager
-            and secure vault built for digital security you control.
+            Your data travels to NovaSafe over TLS. Our servers encrypt passwords, authenticator
+            secrets, notes, and card numbers with AES-256-GCM before storing them, using keys that
+            NovaSafe manages.
           </p>
         </motion.header>
 
@@ -204,7 +203,7 @@ export const EncryptionFlow = () => {
             </div>
 
             <p className="relative mt-8 text-center text-[13px] font-medium text-ink-soft">
-              Your data travels securely — only you hold the key.
+              Protected in transit and encrypted in storage.
             </p>
           </div>
         </motion.div>

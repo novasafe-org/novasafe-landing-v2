@@ -149,7 +149,7 @@ export function runStaticBlogRender() {
     {
       title: "NovaSafe Blog — Engineering, Design, and Research",
       description:
-        "Long-form thinking from the team building NovaSafe. Read about password security, zero-knowledge encryption, privacy, and engineering.",
+        "Long-form thinking from the team building NovaSafe. Read about password security, encryption, privacy, and engineering.",
       canonical: `${origin}/blog/`,
       ogType: "website",
     },

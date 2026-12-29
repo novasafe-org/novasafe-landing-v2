@@ -38,12 +38,12 @@ const CAPABILITIES: Capability[] = [
   },
   {
     title: "Secure Notes",
-    description: "Keep encrypted notes private — accessible only to you inside your secure vault.",
+    description: "Keep encrypted notes private — stored inside your secure vault.",
     icon: FileText,
   },
   {
     title: "Payment Cards",
-    description: "Payment card storage with end-to-end encryption for checkout and billing details.",
+    description: "Encrypted storage for card numbers and billing details.",
     icon: CreditCard,
   },
   {
@@ -76,8 +76,7 @@ const KEYWORD_CHIPS = [
 
 const TRUST_BADGES = [
   "AES-256-GCM",
-  "Zero-Knowledge Architecture",
-  "End-to-End Encryption",
+  "TLS in transit",
 ] as const;
 
 const containerVariants = {
@@ -154,8 +153,8 @@ export function CapabilityShowcase() {
             One secure place for everything important
           </h2>
           <p className="mt-4 text-balance text-[15px] leading-relaxed text-ink-soft sm:text-[17px]">
-            Everything you need to protect your digital identity — with end-to-end encryption and
-            zero-knowledge security in one place.
+            Everything you need to protect your digital identity — with encrypted
+            storage in one place.
           </p>
           <ul
             className="mt-6 flex flex-wrap items-center justify-center gap-2"

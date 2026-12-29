@@ -154,7 +154,7 @@ export const CheckList = ({ items }: { items: string[] }) => (
 
 export const CTASection = ({
   title = "Start using NovaSafe today",
-  lede = "It takes 60 seconds. Your data never leaves your device unencrypted.",
+  lede = "Create a free account and add your first password.",
   primary = { label: "Get started free", to: "/pricing" },
   secondary = { label: "Talk to sales", to: "/contact" },
 }: {

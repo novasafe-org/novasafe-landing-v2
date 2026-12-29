@@ -210,19 +210,15 @@ If someone gains access to your passwords, they can access much more than a sing
 That's why keeping those passwords encrypted—even from the company storing them—is so important.
 
 
-# How NovaSafe uses Zero-Knowledge Encryption
+# Does NovaSafe use Zero-Knowledge Encryption?
 
-At NovaSafe, zero-knowledge encryption is part of the foundation of the platform.
+Not today.
 
-Your vault is encrypted on your device before it is synchronized.
+NovaSafe encrypts passwords, authenticator secrets, notes, and card numbers with AES-256-GCM on our servers before storing them.
 
-NovaSafe stores only encrypted data and cannot view the contents of your vault.
+NovaSafe manages the encryption keys, so our systems can decrypt that data to show it to you when you sign in.
 
-That means your passwords, passkeys, secure notes, and other sensitive information remain under your control.
-
-Our goal is simple:
-
-> **Your data belongs to you, and only you should be able to read it.**
+An earlier version of this article said NovaSafe could not view the contents of your vault. That was incorrect, and we have corrected it.
 
 
 ## Final Thoughts

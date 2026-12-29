@@ -7,7 +7,8 @@ export default () => (
     intro="This policy summarises the main controls NovaSafe uses to protect your vault and account. We update it when those controls materially change."
     sections={[
       { id: "crypto", title: "Encryption", body: <L items={[
-        "Passwords, authenticator secrets, and cards are encrypted with AES-256-GCM before they are stored.",
+        "Our servers encrypt passwords, authenticator secrets, secure notes, and card numbers with AES-256-GCM before storing them.",
+        "NovaSafe manages the encryption keys. NovaSafe is not a zero-knowledge service.",
         "Traffic between NovaSafe apps and our servers is protected with TLS.",
         "Account passwords are stored as salted bcrypt hashes.",
       ]} /> },

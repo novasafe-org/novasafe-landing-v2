@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.30
+
+### Changed
+
+Remove unsupported security, company and developer claims
+
 ## v1.1.29
 
 ### Changed

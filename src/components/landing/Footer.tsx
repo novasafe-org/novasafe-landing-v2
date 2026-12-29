@@ -40,7 +40,7 @@ export const Footer = () => (
 
       <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-border/70 pt-6 sm:flex-row sm:items-center">
         <div className="text-[12px] text-muted-foreground">
-          © 2026 NovaSafe Technologies. All rights reserved.
+          © 2026 NovaSafe, operated by Pavankumar Tidke. All rights reserved.
         </div>
         <div className="flex items-center gap-3 text-[11.5px] text-muted-foreground">
           <span className="flex items-center gap-1.5">

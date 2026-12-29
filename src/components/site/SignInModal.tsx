@@ -1,7 +1,9 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { useSearchParams } from "react-router-dom";
+import { Loader2 } from "lucide-react";
 
 import { appConfig, buildLoginEmbedUrl } from "@/config";
+import { Logo } from "@/components/landing/Logo";
 import {
   Dialog,
   DialogContent,
@@ -41,6 +43,7 @@ export function SignInProvider({ children }: { children: ReactNode }) {
   const next = params.get("next") ?? undefined;
   const ref = params.get("ref") ?? undefined;
   const [embedSrc, setEmbedSrc] = useState<string | null>(null);
+  const [openingApp, setOpeningApp] = useState(false);
 
   const openSignIn = useCallback(
     (options?: SignInOptions) => {
@@ -66,6 +69,7 @@ export function SignInProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!open) {
       setEmbedSrc(null);
+      setOpeningApp(false);
       return;
     }
     setEmbedSrc(buildLoginEmbedUrl({ next, ref }));
@@ -77,6 +81,7 @@ export function SignInProvider({ children }: { children: ReactNode }) {
       const data = event.data as { type?: string; url?: string } | null;
       if (!data || data.type !== "novasafe-login-redirect" || typeof data.url !== "string") return;
       if (!allowedRedirect(data.url)) return;
+      setOpeningApp(true);
       window.location.assign(data.url);
     };
     window.addEventListener("message", onMessage);
@@ -92,12 +97,20 @@ export function SignInProvider({ children }: { children: ReactNode }) {
     <SignInContext.Provider value={value}>
       {children}
       <Dialog open={open} onOpenChange={(nextOpen) => (nextOpen ? openSignIn({ next, ref }) : closeSignIn())}>
-        <DialogContent className="max-h-[90vh] w-[min(100%-1.5rem,560px)] max-w-[560px] overflow-hidden border-border bg-background p-0 pt-10 sm:rounded-2xl">
+        <DialogContent className="max-h-[90vh] w-[min(100%-1.5rem,560px)] max-w-[560px] overflow-hidden border-border bg-background p-0 sm:rounded-2xl">
           <DialogHeader className="sr-only">
             <DialogTitle>Sign in</DialogTitle>
             <DialogDescription>Sign in to NovaSafe with your existing account.</DialogDescription>
           </DialogHeader>
-          {embedSrc ? (
+          <div className="flex items-center px-5 pb-1 pt-4 pr-12">
+            <Logo />
+          </div>
+          {openingApp ? (
+            <div className="flex h-[min(78vh,640px)] flex-col items-center justify-center gap-3 text-sm text-muted-foreground">
+              <Loader2 className="h-8 w-8 animate-spin text-primary" aria-hidden />
+              <span>Opening your vault…</span>
+            </div>
+          ) : embedSrc ? (
             <iframe
               title="Sign in to NovaSafe"
               src={embedSrc}

@@ -111,8 +111,12 @@ export function SignInProvider({ children }: { children: ReactNode }) {
   );
 }
 
+const staticSignIn: SignInContextValue = {
+  open: false,
+  openSignIn: () => {},
+  closeSignIn: () => {},
+};
+
 export function useSignIn() {
-  const value = useContext(SignInContext);
-  if (!value) throw new Error("useSignIn must be used within SignInProvider");
-  return value;
+  return useContext(SignInContext) ?? staticSignIn;
 }

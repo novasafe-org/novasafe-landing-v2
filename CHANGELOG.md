@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.29
+
+### Changed
+
+Remove leftover certification claims from landing security copy
+
 ## v1.1.28
 
 ### Changed

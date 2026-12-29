@@ -1,5 +1,19 @@
 [
   {
+    "slug": "policy-based-access-control-patterns",
+    "title": "Policy-Based Access Control Patterns",
+    "markdownFile": "policy-based-access-control-patterns.md",
+    "description": "Access decisions become difficult to manage when applications rely on scattered role checks, hard-coded exceptions, and assumptions about user context. Policy-based access control PBAC offers a way…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "identity-and-access-management",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-29T15:31:06.561Z",
+    "updatedAt": "2026-12-29T15:31:06.561Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "attribute-based-access-control-explained",
     "title": "Attribute-Based Access Control Explained",
     "markdownFile": "attribute-based-access-control-explained.md",

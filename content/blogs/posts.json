@@ -1,5 +1,19 @@
 [
   {
+    "slug": "role-based-access-control-explained",
+    "title": "Role-Based Access Control Explained",
+    "markdownFile": "role-based-access-control-explained.md",
+    "description": "Role-based access control RBAC is a way to manage access by assigning permissions to roles, then assigning people or service accounts to those roles. Instead of granting every user access one permi…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "identity-and-access-management",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-29T07:31:00.727Z",
+    "updatedAt": "2026-12-29T07:31:00.727Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "identity-lifecycle-management-from-joiner-to-leaver",
     "title": "Identity Lifecycle Management From Joiner to Leaver",
     "markdownFile": "identity-lifecycle-management-from-joiner-to-leaver.md",

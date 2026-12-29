@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.33
+
+### Changed
+
+Correct encryption wording on the changelog and passkeys pages
+
 ## v1.1.32
 
 ### Changed

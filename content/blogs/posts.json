@@ -1,5 +1,19 @@
 [
   {
+    "slug": "attribute-based-access-control-explained",
+    "title": "Attribute-Based Access Control Explained",
+    "markdownFile": "attribute-based-access-control-explained.md",
+    "description": "Attribute-based access control ABAC makes authorization decisions by evaluating attributes about a requester, the resource they want to access, the action they want to perform, and the surrounding …",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "identity-and-access-management",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-29T11:31:01.581Z",
+    "updatedAt": "2026-12-29T11:31:01.581Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "role-based-access-control-explained",
     "title": "Role-Based Access Control Explained",
     "markdownFile": "role-based-access-control-explained.md",

@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.34
+
+### Changed
+
+Name the operator as Pavankumar Tidke in the Terms and footer
+
 ## v1.1.33
 
 ### Changed

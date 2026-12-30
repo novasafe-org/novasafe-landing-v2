@@ -14,7 +14,6 @@ import Security from "./pages/marketing/Security";
 import FeaturesPage from "./pages/marketing/Features";
 
 import PasswordManager from "./pages/features/PasswordManager";
-import Passkeys from "./pages/features/Passkeys";
 import SecureSharing from "./pages/features/SecureSharing";
 
 import Changelog from "./pages/developers/Changelog";
@@ -71,7 +70,7 @@ const App = () => (
 
           {/* Feature subpages */}
           <Route path="/features/password-manager" element={<PasswordManager />} />
-          <Route path="/features/passkeys" element={<Passkeys />} />
+          <Route path="/features/passkeys" element={<Navigate to="/features" replace />} />
           <Route path="/features/secure-sharing" element={<SecureSharing />} />
 
           {/* Developers */}

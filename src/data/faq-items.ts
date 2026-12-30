@@ -2,7 +2,6 @@ import type { LucideIcon } from "lucide-react";
 import {
   ArrowRightLeft,
   Building2,
-  Fingerprint,
   KeyRound,
   Lock,
   Shield,
@@ -24,7 +23,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "difference",
     question: "How is NovaSafe different from a password manager?",
     answer:
-      "NovaSafe is more than a password manager. It helps protect passwords, passkeys, authenticator codes, secure notes, payment cards, SSH keys, recovery codes and other sensitive information inside one encrypted vault.",
+      "NovaSafe is more than a password manager. It helps protect passwords, authenticator codes, secure notes, payment cards, SSH keys, recovery codes and other sensitive information inside one encrypted vault.",
     icon: KeyRound,
   },
   {
@@ -38,15 +37,8 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "store",
     question: "What can I store in NovaSafe?",
     answer:
-      "You can securely store passwords, passkeys, authenticator codes, secure notes, payment cards, SSH keys, API credentials, recovery codes and other sensitive information in your secure vault.",
+      "You can securely store passwords, authenticator codes, secure notes, payment cards, SSH keys, API credentials, recovery codes and other sensitive information in your secure vault.",
     icon: Vault,
-  },
-  {
-    id: "passkeys",
-    question: "Does NovaSafe support passkeys?",
-    answer:
-      "Yes. NovaSafe works as a passkey manager, allowing you to sign in to supported websites and applications with modern passwordless authentication instead of traditional passwords.",
-    icon: Fingerprint,
   },
   {
     id: "authenticator",
@@ -59,7 +51,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "devices",
     question: "Can I use NovaSafe on multiple devices?",
     answer:
-      "Yes. Your encrypted vault securely syncs across your devices so you can access passwords, passkeys and secure notes wherever you work.",
+      "Yes. Your encrypted vault securely syncs across your devices so you can access passwords and secure notes wherever you work.",
     icon: Smartphone,
   },
   {

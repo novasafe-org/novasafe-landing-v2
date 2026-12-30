@@ -9,7 +9,6 @@ const groups: { t: string; l: { label: string; href: string }[] }[] = [
     { label: "Security", href: "/security" },
     { label: "Pricing", href: "/pricing" },
     { label: "Password Manager", href: "/features/password-manager" },
-    { label: "Passkeys", href: "/features/passkeys" },
     { label: "Secure Sharing", href: "/features/secure-sharing" },
   ]},
   { t: "Developers", l: [

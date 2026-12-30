@@ -394,7 +394,7 @@ export function PasswordGenerator() {
             <EduCard
               n="03"
               title="Passwords vs. passkeys"
-              body="Passkeys replace passwords with cryptographic key pairs bound to your device. Phishing-proof by design, and NovaSafe stores them alongside your vault."
+              body="Passkeys replace passwords with cryptographic key pairs bound to a device. They can resist phishing, but setup and recovery differ by service."
             />
             <EduCard
               n="04"
@@ -467,7 +467,6 @@ export function PasswordGenerator() {
             {[
               { icon: Lock, title: "Encrypted storage", body: "Vault secrets are encrypted with AES-256-GCM before they are stored.", href: LANDING_ROUTES.security },
               { icon: KeyRound, title: "Passwords", body: "Autofill across every device. Import from any manager in one click.", href: "/features/password-manager" },
-              { icon: Fingerprint, title: "Passkeys", body: "Store and sync FIDO2 passkeys alongside your passwords.", href: "/features/passkeys" },
               { icon: Shield, title: "Authenticator", body: "Built-in TOTP codes so 2FA lives right next to the account it protects.", href: LANDING_ROUTES.features },
               { icon: StickyNote, title: "Secure notes", body: "Encrypted notes for recovery codes, WiFi passwords, and anything private.", href: LANDING_ROUTES.features },
               { icon: CreditCard, title: "Payment cards", body: "Autofill checkout without exposing your card details to a website.", href: LANDING_ROUTES.features },

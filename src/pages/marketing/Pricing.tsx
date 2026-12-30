@@ -20,7 +20,7 @@ const proPrice = {
 };
 
 const freeFeatures = [
-  "Up to 50 passwords & passkeys",
+  "Up to 50 passwords",
   "Single device",
   "Built-in authenticator",
   "AES-256-GCM encrypted storage",
@@ -28,7 +28,7 @@ const freeFeatures = [
 ];
 
 const proFeatures = [
-  "Unlimited passwords, passkeys & notes",
+  "Unlimited passwords & notes",
   "Sync across every device",
   "Secure sharing",
   "File attachments",
@@ -39,7 +39,6 @@ const proFeatures = [
 type Row = { label: string; free: boolean | string; pro: boolean | string };
 const matrix: Row[] = [
   { label: "Unlimited passwords", free: false, pro: true },
-  { label: "Passkeys", free: true, pro: true },
   { label: "Secure notes", free: true, pro: true },
   { label: "Device sync", free: "1 device", pro: "Unlimited" },
   { label: "Authenticator", free: true, pro: true },

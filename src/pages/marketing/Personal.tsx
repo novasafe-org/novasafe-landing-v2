@@ -4,7 +4,7 @@ import { Heart, Smartphone, Eye, Bell, Users, Lock } from "lucide-react";
 
 const Personal = () => (
   <PageShell>
-    <PageHero eyebrow="For individuals & families" title={<>The vault for everything <span className="text-gradient-primary">that's just yours.</span></>} lede="Passwords. Passkeys. Bank cards. Recovery codes. Family secrets. NovaSafe keeps it all sealed — and effortless to use." />
+    <PageHero eyebrow="For individuals & families" title={<>The vault for everything <span className="text-gradient-primary">that's just yours.</span></>} lede="Passwords. Bank cards. Recovery codes. Family secrets. NovaSafe keeps it all sealed — and effortless to use." />
     <Section className="!pt-0">
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {[

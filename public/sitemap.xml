@@ -31,12 +31,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://novasafe.io/features/passkeys</loc>
-    <lastmod>2026-06-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://novasafe.io/features/secure-sharing</loc>
     <lastmod>2026-06-25</lastmod>
     <changefreq>monthly</changefreq>

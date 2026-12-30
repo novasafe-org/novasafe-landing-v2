@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.35
+
+### Changed
+
+Remove passkey claims from the public site
+
 ## v1.1.34
 
 ### Changed

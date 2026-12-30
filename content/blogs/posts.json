@@ -1,5 +1,19 @@
 [
   {
+    "slug": "privileged-access-management-fundamentals",
+    "title": "Privileged Access Management Fundamentals",
+    "markdownFile": "privileged-access-management-fundamentals.md",
+    "description": "Privileged accounts can change configurations, access sensitive data, manage identities, and control infrastructure. Those capabilities are necessary for operating modern environments, but they als…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "identity-and-access-management",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-30T03:30:57.587Z",
+    "updatedAt": "2026-12-30T03:30:57.587Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "segregation-of-duties-in-iam",
     "title": "Segregation of Duties in IAM",
     "markdownFile": "segregation-of-duties-in-iam.md",

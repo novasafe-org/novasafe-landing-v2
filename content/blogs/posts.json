@@ -1,5 +1,19 @@
 [
   {
+    "slug": "just-in-time-privileged-access",
+    "title": "Just-in-Time Privileged Access",
+    "markdownFile": "just-in-time-privileged-access.md",
+    "description": "Standing administrator rights make it easy for authorized staff and services to perform routine work—but they also leave powerful permissions available when they are not needed. Just-in-time JIT pr…",
+    "featuredImage": null,
+    "tags": [],
+    "categorySlug": "identity-and-access-management",
+    "author": "NovaSafe Team",
+    "publishedAt": "2026-12-30T11:30:57.180Z",
+    "updatedAt": "2026-12-30T11:30:57.180Z",
+    "featured": false,
+    "status": "published"
+  },
+  {
     "slug": "privileged-access-management-fundamentals",
     "title": "Privileged Access Management Fundamentals",
     "markdownFile": "privileged-access-management-fundamentals.md",

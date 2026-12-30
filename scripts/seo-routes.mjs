@@ -36,7 +36,6 @@ export const seoRoutes = Object.freeze([
 
   // ---- Feature deep-dives ----------------------------------------------
   { path: "/features/password-manager",        priority: 0.7, changefreq: "monthly" },
-  { path: "/features/passkeys",                priority: 0.7, changefreq: "monthly" },
   { path: "/features/secure-sharing",          priority: 0.7, changefreq: "monthly" },
 
   // ---- Company / contact ----------------------------------------------

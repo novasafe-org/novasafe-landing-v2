@@ -3,7 +3,7 @@ import { PageHero, Section } from "@/components/site/primitives";
 
 const cases = [
   { co: "Atlas Bank", i: "Finance", m: "18,000 seats migrated in 21 days", e: "A regulated retail bank consolidated three legacy password managers onto NovaSafe with zero downtime." },
-  { co: "Nordic Air", i: "Aviation", m: "94% reduction in credential incidents", e: "Pilots and ground crews now use passkeys for every operational system." },
+  { co: "Nordic Air", i: "Aviation", m: "94% reduction in credential incidents", e: "Pilots and ground crews now keep operational logins in individual vault accounts." },
   { co: "Lumen Health", i: "Healthcare", m: "HIPAA-compliant in 3 weeks", e: "A 4,200-employee hospital network replaced shared spreadsheets with role-aware vaults." },
   { co: "Vertex Robotics", i: "Manufacturing", m: "Secrets rotation, 6× faster", e: "An industrial robotics company rotates AWS keys across 240 services with one command." },
 ];

@@ -8,7 +8,7 @@ export default () => (
     intro="These Terms of Service ('Terms') govern your access to and use of NovaSafe. By creating an account, downloading our applications, or otherwise using the service, you agree to be bound by these Terms. Please read them carefully — they describe what NovaSafe is, what you can expect from us, and what we expect from you."
     sections={[
       { id: "service", title: "The service", body: <>
-        <P>NovaSafe provides encrypted vaults for credentials, passkeys, secure notes, and related sensitive data, together with the desktop, mobile, browser, and web applications used to access them (the "Service"). The Service is provided by NovaSafe, operated by Pavankumar Tidke ("NovaSafe", "we", "us").</P>
+        <P>NovaSafe provides encrypted vaults for credentials, secure notes, and related sensitive data, together with the desktop, mobile, browser, and web applications used to access them (the "Service"). The Service is provided by NovaSafe, operated by Pavankumar Tidke ("NovaSafe", "we", "us").</P>
         <P>The Service is provided on a subscription basis. The features included in each plan, and the price for each plan, are described at novasafe.io/pricing. We may add, modify, or remove features over time; where a change is materially adverse to you, we will notify you in advance.</P>
       </> },
       { id: "eligibility", title: "Eligibility and accounts", body: <>

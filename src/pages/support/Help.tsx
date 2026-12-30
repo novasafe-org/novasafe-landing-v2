@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 const groups = [
   { icon: BookOpen, t: "Getting started", d: "Set up your first vault.", to: "/docs/getting-started" },
   { icon: Smartphone, t: "Apps & sync", d: "Install on every device.", to: "/features/cross-platform-sync" },
-  { icon: Key, t: "Passwords & passkeys", d: "Save, autofill, share.", to: "/features/password-manager" },
+  { icon: Key, t: "Passwords", d: "Save, autofill, share.", to: "/features/password-manager" },
   { icon: Building2, t: "Teams & orgs", d: "Invite, roles, policies.", to: "/teams" },
   { icon: Wrench, t: "Account recovery", d: "Restore access safely.", to: "/account-recovery" },
   { icon: ShieldAlert, t: "Security & trust", d: "How encryption works.", to: "/security" },

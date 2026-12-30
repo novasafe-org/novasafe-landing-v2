@@ -3,7 +3,6 @@ import type { LucideIcon } from "lucide-react";
 import {
   CreditCard,
   FileText,
-  Fingerprint,
   KeyRound,
   Lock,
   RotateCcw,
@@ -25,11 +24,6 @@ const CAPABILITIES: Capability[] = [
     title: "Password Manager",
     description: "Securely store and autofill passwords across devices as part of your digital security workflow.",
     icon: KeyRound,
-  },
-  {
-    title: "Passkey Manager",
-    description: "Manage modern passwordless sign-ins with passkeys for stronger identity security.",
-    icon: Fingerprint,
   },
   {
     title: "Authenticator",
@@ -65,7 +59,6 @@ const CAPABILITIES: Capability[] = [
 
 const KEYWORD_CHIPS = [
   "Passwords",
-  "Passkeys",
   "Authenticator",
   "Secure Notes",
   "Cards",

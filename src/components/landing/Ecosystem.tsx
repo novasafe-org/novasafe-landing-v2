@@ -2,12 +2,12 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import {
   CreditCard,
   FileText,
-  Fingerprint,
   Globe,
   KeyRound,
   Lock,
   Monitor,
   Puzzle,
+  RotateCcw,
   ShieldCheck,
   Smartphone,
   Sparkles,
@@ -33,7 +33,7 @@ const nodes: EcosystemNode[] = [
     icon: Puzzle,
     label: "Browser Extension",
     platforms: "Chrome · Edge · Firefox · Brave",
-    description: "Autofill passwords and passkeys instantly.",
+    description: "Autofill passwords instantly.",
     angle: -90,
     depth: 70,
   },
@@ -70,10 +70,10 @@ const nodes: EcosystemNode[] = [
     depth: 40,
   },
   {
-    icon: Fingerprint,
-    label: "Passkeys",
-    platforms: "Passkey manager",
-    description: "Create and manage passwordless logins.",
+    icon: RotateCcw,
+    label: "Recovery Codes",
+    platforms: "Backup codes",
+    description: "Store backup and recovery codes safely.",
     angle: 90,
     depth: 70,
   },
@@ -206,7 +206,7 @@ export const Ecosystem = () => {
             </span>
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-[15px] leading-relaxed text-[hsl(215_18%_72%)] sm:text-base">
-            Passwords, passkeys, authenticator codes, cards, secure notes, SSH keys and recovery codes —
+            Passwords, authenticator codes, cards, secure notes, SSH keys and recovery codes —
             securely available wherever you work. One password manager and encrypted vault that keeps your
             entire digital identity in sync across browser extension, web vault, mobile app, and desktop app.
           </p>
@@ -273,7 +273,7 @@ export const Ecosystem = () => {
 
         <footer className="relative z-20 mx-auto mt-10 flex max-w-3xl flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[11.5px] text-[hsl(215_18%_72%)]">
           <Pill dot>One vault · every device</Pill>
-          <Pill>Password manager &amp; passkey manager</Pill>
+          <Pill>Password manager</Pill>
           <Pill>Authenticator · secure notes · cards</Pill>
         </footer>
       </div>

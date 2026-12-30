@@ -1,11 +1,10 @@
 import { PageShell } from "@/components/site/PageShell";
 import { PageHero, Section, FeatureCard, CTASection } from "@/components/site/primitives";
 import { Link } from "react-router-dom";
-import { Key, Fingerprint, Share2, Terminal, Smartphone, Lock, Building2, ScanLine } from "lucide-react";
+import { Key, Share2, Terminal, Smartphone, Lock, Building2, ScanLine } from "lucide-react";
 
 const all = [
   { icon: Key, title: "Password Manager", desc: "Sealed credentials, autofilled everywhere.", to: "/features/password-manager", active: true },
-  { icon: Fingerprint, title: "Passkeys", desc: "Phishing-resistant sign-in with WebAuthn.", active: false },
   { icon: Share2, title: "Secure Sharing", desc: "Send secrets without leaking them.", active: false },
   { icon: Terminal, title: "Secrets Management", desc: "API keys & env vars for engineering teams.", active: false },
   { icon: ScanLine, title: "Authenticator", desc: "Built-in OTP with encrypted cloud backup.", active: false },

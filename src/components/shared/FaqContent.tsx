@@ -35,7 +35,7 @@ export function FaqContent({
           Everything you need to know.
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-balance text-[15px] leading-relaxed text-ink-soft sm:text-[17px]">
-          Questions about security, privacy, passwords, passkeys, authenticator codes and how NovaSafe
+          Questions about security, privacy, passwords, authenticator codes and how NovaSafe
           protects your data.
         </p>
       </header>

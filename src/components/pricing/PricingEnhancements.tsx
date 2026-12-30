@@ -60,7 +60,7 @@ export function WhoItsForSection() {
             Built for modern <span className="text-gradient-primary">digital security.</span>
           </>
         }
-        lede="NovaSafe helps individuals store passwords, passkeys, authenticator codes, and secure notes in one encrypted vault."
+        lede="NovaSafe helps individuals store passwords, authenticator codes, and secure notes in one encrypted vault."
       />
       <div className="mx-auto grid max-w-5xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {audiences.map((audience) => {
@@ -233,7 +233,7 @@ export function PricingSeoContent() {
             compromising privacy — your data stays under your control.
           </p>
           <p>
-            Free and Pro include passwords, passkeys, authenticator codes, and secure notes. Pro adds
+            Free and Pro include passwords, authenticator codes, and secure notes. Pro adds
             unlimited items, sync across devices, and secure sharing. Team collaboration is planned
             separately and is not part of the current Free or Pro plans.
           </p>
